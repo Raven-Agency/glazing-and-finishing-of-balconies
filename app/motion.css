@@ -10,7 +10,7 @@
   font-family: system-ui, sans-serif;
 }
 html:is([data-opening="pending"], [data-opening="error"]) #opening-screen { display: grid; }
-html:is([data-opening="pending"], [data-opening="error"]) :is(main, .skip) { visibility: hidden; }
+html:is([data-opening="pending"], [data-opening="error"]) :is(main, .header, .skip) { visibility: hidden; }
 html:is([data-opening="pending"], [data-opening="error"]) { overflow: hidden; }
 .opening-content { display: grid; justify-items: center; gap: 12px; padding: 24px; text-align: center; }
 .opening-content .brand svg { width: 42px; height: 42px; }
@@ -74,6 +74,7 @@ html[data-opening="error"] .opening-actions { display: flex; }
     position: sticky;
     top: 0;
     height: 100svh;
+    padding-top: var(--header-clearance);
     display: grid;
     grid-template: minmax(0, 1fr) / minmax(0, 1fr);
     overflow: clip;
@@ -153,10 +154,6 @@ html[data-opening="error"] .opening-actions { display: flex; }
     stroke-width: 1.1;
     animation: opening-edge 460ms cubic-bezier(.22,.75,.28,1) both;
   }
-  .desktop-menu[data-animate-open="true"] nav:not([hidden]) {
-    animation: menu-edge 170ms cubic-bezier(.18,.75,.28,1) both;
-  }
-  .desktop-menu[data-animate-open="true"] nav:focus-within { animation: none; }
   :is(.menu-panel, .contact-panel)[open] { animation: dialog-surface 165ms cubic-bezier(.2,.72,.28,1) both; }
   :is(.menu-panel, .contact-panel)[open]::backdrop { animation: dialog-backdrop 140ms ease-out both; }
   :is(.button, .quick a, .rail a, .packages a, .inline-action, .footer a, .header-contact, .menu-toggle, .channels a, .close):active {
@@ -176,7 +173,6 @@ html[data-opening="error"] .opening-actions { display: flex; }
   82% { stroke-dasharray: 150 190; stroke-opacity: .85; }
   to { stroke-dasharray: 150 190; stroke-opacity: 0; }
 }
-@keyframes menu-edge { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
 @keyframes dialog-surface { from { opacity: .46; transform: translateY(5px); } to { opacity: 1; transform: none; } }
 @keyframes dialog-backdrop { from { opacity: .35; } to { opacity: 1; } }
 

@@ -58,6 +58,11 @@ export default function Home() {
     <OpeningScreen><Brand labelled /></OpeningScreen>
     <MotionController />
     <a className="skip" href="#services">К содержанию</a>
+    <header className="header" data-layer-id="hero-navigation">
+      <a className="home-link" href="#top" aria-label="БАЛКОН, начало страницы"><Brand labelled /></a>
+      <a className="header-contact" href="#contacts">Контакты</a>
+      <Menu />
+    </header>
     <main>
       <section id="top" className="hero" data-section-id="hero" aria-labelledby="hero-title">
         <div className="hero-ground" data-layer-id="hero-sky" />
@@ -70,11 +75,6 @@ export default function Home() {
           </picture>
           <HeroLight />
         </div>
-        <header className="header" data-layer-id="hero-navigation">
-          <a className="home-link" href="#top" aria-label="БАЛКОН, начало страницы"><Brand labelled /></a>
-          <a className="header-contact" href="#contacts">Контакты</a>
-          <Menu />
-        </header>
         <div className="hero-copy" data-object-id="hero-copy">
           <h1 id="hero-title">Остекление<br /><span>и отделка</span><br />балконов</h1>
           <a className="button hero-cta" href="#estimate" data-intent="Рассчитать стоимость">Рассчитать стоимость <Icon /></a>

@@ -304,18 +304,17 @@ async function desktopControls(browser) {
     await page.waitForFunction(()=>getComputedStyle(document.querySelector('.hero-cta svg')).transform!=='none');
     await page.mouse.move(7,7);
     await page.waitForFunction(()=>getComputedStyle(document.querySelector('.hero-cta svg')).transform==='none');
-    const menu=page.getByRole('button',{name:'Меню'});
-    await menu.click();
-    await menu.click();
-    assert(await page.locator('#desktop-navigation').evaluate(e=>e.getAnimations().length>0));
+    const nav=page.locator('#desktop-navigation');
+    assert(await nav.isVisible());
+    assert.equal(await page.getByRole('button',{name:'Меню'}).count(),0);
     await page.keyboard.press('Escape');
-    assert(await page.locator('#desktop-navigation').isHidden());
+    assert(await nav.isVisible());
     await page.evaluate(()=>location.hash='estimate');
     await page.getByRole('button',{name:'Подготовить заявку'}).click();
     assert(await page.locator('.contact-panel').evaluate(e=>e.getAnimations().length>0));
     await page.keyboard.press('Escape');
     assert(await page.getByRole('button',{name:'Подготовить заявку'}).evaluate(e=>e===document.activeElement));
-    return 'hover/leave, desktop reveal, dialog opening and focus restoration';
+    return 'hover/leave, persistent desktop navigation, dialog opening and focus restoration';
   } finally {await context.close();}
 }
 

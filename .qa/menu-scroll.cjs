@@ -1,7 +1,7 @@
 const { chromium, devices } = require('playwright-core');
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
-const base='http://127.0.0.1:3917/';
+const base=process.env.QA_BASE_URL || 'http://127.0.0.1:3917/';
 
 async function run(browser,width,reduced){
   const options={viewport:{width,height:width>900?900:844},reducedMotion:reduced?'reduce':'no-preference'};
@@ -16,7 +16,8 @@ async function run(browser,width,reduced){
     for(const [name,id] of links){
       const desktop=width>900;
       const menu=page.getByRole('button',{name:'Меню',exact:true});
-      if(!desktop||await menu.getAttribute('aria-expanded')==='false')await menu.click();
+      if(desktop) assert.equal(await menu.count(),0);
+      else await menu.click();
       const nav=desktop?page.locator('#desktop-navigation'):page.getByRole('dialog',{name:'Навигация'});
       const link=nav.getByRole('link',{name,exact:true});
       await link.focus();
@@ -44,14 +45,16 @@ async function run(browser,width,reduced){
         samples:window.menuScrollSamples,
         hash:location.hash,
         top:Math.round(document.getElementById(id).getBoundingClientRect().top),
+        headerBottom:document.querySelector('.header').getBoundingClientRect().bottom,
         story:document.querySelector('[data-story-current]')?.id||null,
       }),id);
       const intermediate=new Set(result.samples.filter(y=>y>start+8&&y<result.y-8)).size;
       if(reduced)assert.equal(intermediate,0,JSON.stringify(result));
       else assert(intermediate>=5,name+' skipped: '+JSON.stringify(result));
       if(!reduced&&(id==='services'||id==='works'))assert.equal(result.story,id);
-      if(id==='prices')assert(Math.abs(result.top)<=2);
-      assert.equal(await menu.getAttribute('aria-expanded'),'false');
+      if(id==='prices')assert(Math.abs(result.top-result.headerBottom)<=2);
+      if(desktop) assert(await nav.isVisible());
+      else assert.equal(await menu.getAttribute('aria-expanded'),'false');
       observations.push({id,start,end:result.y,intermediate});
     }
     await page.goBack();
@@ -64,7 +67,7 @@ async function run(browser,width,reduced){
 }
 
 (async()=>{
-  const browser=await chromium.launch({executablePath:'C:/Users/alank/AppData/Local/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-win64/chrome-headless-shell.exe',args:['--no-sandbox']});
+  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH || 'C:/Users/alank/AppData/Local/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-win64/chrome-headless-shell.exe',args:['--no-sandbox']});
   try{
     const results=[];
     for(const [width,reduced] of [[1440,false],[390,false],[390,true]]){

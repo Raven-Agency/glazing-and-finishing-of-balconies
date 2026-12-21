@@ -113,6 +113,8 @@ function createAnimator(signal, reduced) {
   const phone = matchMedia('(max-width: 720px)');
   const tablet = matchMedia('(max-width: 900px)');
   const sectionMotion = createSectionMotion(signal);
+  const header = document.querySelector('.header');
+  const building = document.querySelector('.hero-image');
   const layout = scenes.map(scene => {
     const target = document.querySelector(scene.selector);
     const host = target.querySelector(scene.host) || target;
@@ -138,6 +140,11 @@ function createAnimator(signal, reduced) {
     const viewport = window.visualViewport?.height || innerHeight;
     const scrollDelta = Math.abs(scrollY - previousScroll);
     previousScroll = scrollY;
+    const scrolled = scrollY > 8;
+    if (header.hasAttribute('data-scrolled') !== scrolled) header.toggleAttribute('data-scrolled', scrolled);
+    const offset = reduced.matches ? 0 : Math.min(Math.max(0, scrollY) * (tablet.matches ? .032 : .052), tablet.matches ? 18 : 34);
+    const shift = offset ? 'translate3d(0, ' + offset.toFixed(2) + 'px, 0)' : '';
+    if (building.style.getPropertyValue('--facade-shift') !== shift) building.style.setProperty('--facade-shift', shift);
     if (reduced.matches || document.hidden ||
         document.querySelector('dialog[open], .estimate form :focus')) {
       for (const scene of layout) scene.tracks.forEach(stopTrack);

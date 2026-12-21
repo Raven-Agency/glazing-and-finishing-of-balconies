@@ -203,7 +203,8 @@ export function createSectionMotion(signal) {
     cancelAnimationFrame(anchorFrame);
     cancelMenuFocus?.();
     if (link.hash !== location.hash) history.pushState(null, '', link.hash);
-    const top = storyAnchorPosition(anchor) ?? (scrollY + anchor.getBoundingClientRect().top);
+    const clearance = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const top = storyAnchorPosition(anchor) ?? (scrollY + anchor.getBoundingClientRect().top - clearance);
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({ top, behavior: reduced ? 'instant' : 'smooth' });
     focusOnArrival(anchor, top);

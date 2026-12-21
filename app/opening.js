@@ -197,7 +197,7 @@ export function startOpening(hero, ready, signal) {
       if (element.dataset.readiness === 'failed') element.dataset.imageFallback = '';
     });
     reveal(false);
-    hero.querySelector('.home-link').focus({ preventScroll: true });
+    document.querySelector('.header .home-link').focus({ preventScroll: true });
   }, { signal });
   prepareOpening(hero, signal).then(prepared => {
     if (signal.aborted || root.dataset.opening !== 'pending') return;

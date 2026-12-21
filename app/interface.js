@@ -16,54 +16,26 @@ const sections = [
 export function Menu() {
   const panel = useRef(null);
   const mobileTrigger = useRef(null);
-  const desktopTrigger = useRef(null);
   const desktopMenu = useRef(null);
-  const [desktopOpen, setDesktopOpen] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [menuOpened, setMenuOpened] = useState(false);
 
   useEffect(() => {
     desktopMenu.current.dataset.controlsReady = 'true';
     document.dispatchEvent(new Event('site-controls-ready'));
     const wide = window.matchMedia('(min-width: 901px)');
 
-    function closeInactiveMenu() {
+    function closeMobileMenu() {
       if (wide.matches) panel.current.close();
-      else setDesktopOpen(false);
     }
 
-    wide.addEventListener('change', closeInactiveMenu);
-    return () => wide.removeEventListener('change', closeInactiveMenu);
+    wide.addEventListener('change', closeMobileMenu);
+    return () => wide.removeEventListener('change', closeMobileMenu);
   }, []);
 
-  useEffect(() => {
-    if (!desktopOpen) return;
-
-    function closeOnEscape(event) {
-      if (event.key !== 'Escape' || !desktopTrigger.current.getClientRects().length) return;
-      setDesktopOpen(false);
-      desktopTrigger.current.focus();
-    }
-
-    function closeOutside(event) {
-      if (desktopMenu.current.getClientRects().length && !desktopMenu.current.contains(event.target)) setDesktopOpen(false);
-    }
-
-    document.addEventListener('keydown', closeOnEscape);
-    document.addEventListener('pointerdown', closeOutside);
-    return () => {
-      document.removeEventListener('keydown', closeOnEscape);
-      document.removeEventListener('pointerdown', closeOutside);
-    };
-  }, [desktopOpen]);
-
   return <>
-    <div className="desktop-menu" ref={desktopMenu} data-open={desktopOpen} data-animate-open={menuOpened}>
-      <button ref={desktopTrigger} className="menu-toggle" onClick={() => { setMenuOpened(true); setDesktopOpen(!desktopOpen); }} aria-controls="desktop-navigation" aria-expanded={desktopOpen}>
-        <span><Icon family={desktopOpen ? "right" : "left"} /></span> Меню
-      </button>
-      <nav id="desktop-navigation" aria-label="Разделы сайта" data-menu-navigation hidden={!desktopOpen}>
-        {sections.map(([id, title]) => <a key={id} href={'#' + id} onClick={() => setDesktopOpen(false)}>{title}</a>)}
+    <div className="desktop-menu" ref={desktopMenu}>
+      <nav id="desktop-navigation" aria-label="Разделы сайта" data-menu-navigation>
+        {sections.map(([id, title]) => <a key={id} href={'#' + id}>{title}</a>)}
       </nav>
     </div>
     <button ref={mobileTrigger} className="menu-toggle mobile-menu-toggle" onClick={() => { panel.current.showModal(); setMobileOpen(true); }} aria-haspopup="dialog" aria-expanded={mobileOpen}>
