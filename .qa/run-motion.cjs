@@ -5,9 +5,14 @@ server.stdout.on('data',d=>{
   process.stdout.write(d);
   if(launched||!String(d).includes('Ready'))return;
   launched=true;
-  const commands=process.argv.slice(2).map(mode=>{
-    if(mode==='menu')return ['.qa/menu-scroll.cjs'];
-    if(mode==='sections')return ['.qa/section-motion.cjs'];
+  const requested=process.argv.slice(2);
+  const oldMode=mode=>['profile','lighthouse','legacy','performance'].includes(mode);
+  const shellModes=requested.filter(oldMode);
+  const jobs=[];
+  if(!requested.length||requested.some(mode=>!oldMode(mode))){
+    jobs.push([process.env.PYTHON || (process.platform==='win32'?'python':'python3'),['checks/motion.py']]);
+  }
+  const commands=shellModes.map(mode=>{
     if(mode==='profile')return ['.qa/motion-frame-profile.cjs'];
     if(mode==='lighthouse')return ['.qa/motion-lighthouse.cjs'];
     if(mode==='legacy'||mode==='performance'){
@@ -17,8 +22,13 @@ server.stdout.on('data',d=>{
     }
     return ['.qa/motion-browser.cjs',mode];
   });
-  Promise.all(commands.map(args=>new Promise(resolve=>{
-    spawn(process.execPath,args,{stdio:'inherit'}).on('exit',resolve);
-  }))).then(codes=>{process.exitCode=codes.some(code=>code!==0)?1:0;server.kill()});
+  jobs.push(...commands.map(args=>[process.execPath,args]));
+  (async()=>{try{
+    for(const [bin,args] of jobs){
+      const code=await new Promise(resolve=>{const job=spawn(bin,args,{stdio:'inherit',env:{...process.env,QA_BASE_URL:'http://127.0.0.1:3917/'}});
+        job.on('error',()=>resolve(1));job.on('exit',code=>resolve(code??1));});
+      if(code)process.exitCode=code;
+    }
+  }finally{server.kill()}})();
 });
 server.on('exit',code=>{if(!launched)process.exitCode=code??1});

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { contacts } from './contacts';
-import { prices } from './content';
+import { prices, packages } from './content';
 import { Icon } from './pictogram';
 
 const sections = [
@@ -57,7 +57,7 @@ export function Menu() {
 }
 
 const intents = ['Рассчитать стоимость', 'Записаться на замер', 'Подобрать остекление', 'Получить консультацию'];
-const options = ['Пока не определился', ...prices.map(([label]) => label), 'Базовое остекление', 'Остекление с отделкой', 'Панорамное остекление'];
+const options = ['Пока не определился', ...new Set([...prices, ...packages].map(([label]) => label).concat('Холодное остекление','Тёплое остекление','Панорамное остекление'))];
 
 export function Estimate() {
   const form = useRef(null);

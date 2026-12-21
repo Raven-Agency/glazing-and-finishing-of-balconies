@@ -1,0 +1,162 @@
+{
+  "template": "balcony-glazing",
+  "route": "/",
+  "language": "ru",
+  "revision": "motion-repair-1.2",
+  "engine": {
+    "gsap": "3.15.1",
+    "plugins": [
+      "ScrollTrigger"
+    ],
+    "scope": "client effect, matchMedia, one ScrollTrigger master for the held spread; native sticky and native scrolling"
+  },
+  "entry": {
+    "markup": "app/page.js",
+    "runtime": "app/motion-controller.js",
+    "readiness": "app/opening.js",
+    "styles": [
+      "app/style.css",
+      "app/motion.css",
+      "app/scene-posters.css"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hero-architecture",
+      "sources": [
+        "public/media/hero-facade-v3.webp",
+        "public/media/hero-mobile.webp"
+      ],
+      "drivers": "app/facade-motion.js: 4.35 s finite GSAP viewing movement per visit, repeat after deliberate return, and damped fine-pointer sightline; app/motion-controller.js: independent native-scroll facade channel",
+      "registration": "facade base at 54% 96%, separate clear pane tracings from 900 × 376.5 and 350 × 525 coordinate frames in FacadeView; reuse exact same source candidates",
+      "fallback": "original still, static reduced-motion, existing local reserve on load failure"
+    },
+    {
+      "id": "hero-to-services",
+      "targets": [
+        ".hero",
+        ".dark"
+      ],
+      "driver": "desktop-only native sticky crop beneath the original incoming rounded dark surface; enabled only with the fitted story"
+    },
+    {
+      "id": "three-chapter-story",
+      "targets": [
+        "#services",
+        ".story-services",
+        "#works"
+      ],
+      "driver": "app/section-motion.js: weighted single GSAP master scrubbed by ScrollTrigger across native .scroll-story-stage",
+      "phases": "two photographic halves approach their meeting stile; side service groups and middle element take over; the central room precedes side rooms; opaque readable holds, reverse and release",
+      "geometry": "position, stage height and word-count-derived travel are measured; overflow disables pin; direct hashes target chapter holds; inactive scenes inert; only transition neighbors can remain painted"
+    },
+    {
+      "id": "gallery-optics",
+      "targets": [
+        ".gallery-main .motion-light",
+        ".gallery-item:not(.gallery-main) .gallery-photo"
+      ],
+      "sources": [
+        "public/media/work.webp",
+        "public/media/rest.webp",
+        "public/media/storage.webp"
+      ],
+      "driver": "glass-to-desk edge tracks follow the gallery chapter, or the real photo viewport on natural-flow screens; side-frame depth is desktop only"
+    },
+    {
+      "id": "window-section",
+      "targets": [
+        ".material-bg",
+        ".material-object",
+        ".material-detail"
+      ],
+      "sources": [
+        "public/media/profile.webp",
+        "public/media/detail.webp"
+      ],
+      "driver": "local ScrollTrigger frame: support opens behind the section, profile settles around its base, adjacent joint opens through mask; glass/metal edge accents are local"
+    },
+    {
+      "id": "reading",
+      "targets": [
+        "#prices",
+        "#process",
+        "#estimate",
+        "#reviews",
+        "#contacts"
+      ],
+      "driver": "static reading; real links, focus/press feedback and native form controls only"
+    }
+  ],
+  "capabilities": {
+    "desktopPin": "min-width:901px, min-height:680px, hover:hover, pointer:fine, motion permitted, actual fit and no active touch input",
+    "phoneTabletShort": "natural vertical flow; diptych aperture and profile detail at local viewport positions",
+    "reducedMotion": "no pin, cascade, animated hero or hover choreography; semantic order and control outcomes unchanged",
+    "hybrid": "real pointer type can release/re-enable holding without excluding touch-capable laptops"
+  },
+  "lifecycle": {
+    "startup": "original watchdog, image/font/control readiness; non-root/history/hash skip curtain; poster and local still fallback",
+    "cleanup": "matchMedia reverts timelines; AbortController, observer disconnect and animation-frame cleanup; resize/readiness refresh batched; no permanent hero ticker",
+    "anchor": "direct, menu, keyboard and history routes select readable scene; top bypasses the held hero geometry"
+  },
+  "collections": {
+    "data": "app/content.js",
+    "keys": "unique labels; responsive native document grids, not fixed carousel indices",
+    "prices": "shared by the price list, estimate aside and choices",
+    "packages": "same source for cards and selector; statically offered services also stay selectable",
+    "steps": "ordered list",
+    "demoReviews": "illustrative examples, no invented replacement records"
+  },
+  "controls": {
+    "sources": [
+      "app/interface.js",
+      "app/contacts.js"
+    ],
+    "header": "fixed; five persistent desktop links / native mobile navigation dialog",
+    "estimate": "native select, constrained dimensions, editable text, local formatted summary, clipboard fallback, three disclosed demonstration messenger links",
+    "dialogs": "native showModal/close, Escape, return focus, controlled opacity/backdrop, scroll lock"
+  },
+  "verification": {
+    "runner": "checks/motion.py",
+    "mode": "local production Chromium, emulated profiles; no claim of deployment or physical-device checks",
+    "evidence": "private MOTION_QA_REPORT.md and recordings, outside the public site",
+    "browser": "Chromium 158.0.8127.0 / Next.js production",
+    "viewportProfiles": [
+      "1920x1080",
+      "1440x900",
+      "1366x768",
+      "1280x720",
+      "1024x768",
+      "960x530",
+      "901x686",
+      "844x390",
+      "768x1024",
+      "430x932",
+      "390x844",
+      "360x740"
+    ],
+    "collectionCases": [
+      "zero",
+      "one",
+      "nominal",
+      "plus-one",
+      "plus-fifteen"
+    ],
+    "confirmed": [
+      "three-phase hold and release, reverse, same-document navigation",
+      "real fixed header, touch menu, dialog exit, focus and local form output",
+      "hybrid touch-to-mouse transition and reduced-motion teardown/re-entry",
+      "final facade absolute travel and deliberate-return test",
+      "material and image fallback, no-JavaScript reading",
+      "paired local frame pacing and reduced-motion visual comparison"
+    ],
+    "independentReviewer": "No separate specialist; separate critical playback of real recordings",
+    "notVerified": [
+      "physical mobile hardware",
+      "Safari/Firefox",
+      "deployed domain and field metrics",
+      "delivery to external messengers"
+    ],
+    "performanceNote": "On local software-rendered Chromium the 390px fixed-distance stress p95 was 66.6–66.7 ms vs 33.4 ms originally. Different natural-flow vs held scenes are reached by that input. Median was 16.7 ms; no claim of universal improvement. Private report includes a separate all-assets-warm, same-scenes comparison."
+  }
+}

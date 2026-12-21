@@ -51,8 +51,6 @@ html[data-opening="error"] .opening-actions { display: flex; }
   stroke-width: 4;
   stroke-dasharray: 24 176;
 }
-.hero-light path { stroke: #fff1d4; stroke-width: 2.4; }
-@media (max-width: 900px) { .hero-light path { stroke-width: 4.2; } }
 .gallery-photo .motion-light { overflow: hidden; }
 .motion-light .secondary-light { stroke-width: 3; }
 .motion-light .warm-light { stroke: #ffddaa; }
@@ -64,11 +62,11 @@ html[data-opening="error"] .opening-actions { display: flex; }
 .scroll-story .services { padding-bottom: 0; }
 .story-services { padding-top: 0; }
 
-@media (min-height: 580px) and (prefers-reduced-motion: no-preference) {
+@media (min-width:901px) and (min-height:680px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
   html[data-scroll-chapters] .scroll-story::after {
     content: "";
     display: block;
-    height: max(1150px, 198svh);
+    height: var(--story-travel, 310svh);
   }
   html[data-scroll-chapters] .scroll-story-stage {
     position: sticky;
@@ -87,7 +85,7 @@ html[data-opening="error"] .opening-actions { display: flex; }
     flex-direction: column;
     justify-content: center;
   }
-  html[data-scroll-chapters] [data-story-scene]:not([data-story-current]) {
+  html[data-scroll-chapters] [data-story-scene]:not([data-story-present]) {
     visibility: hidden;
   }
   html[data-scroll-chapters] [data-story-scene] .balanced {
@@ -131,31 +129,14 @@ html[data-opening="error"] .opening-actions { display: flex; }
     html[data-scroll-chapters] .story-services .service-line { gap: clamp(22px, 5svh, 44px); }
   }
 }
-.comparison-light {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 44%;
-  opacity: 0;
-  pointer-events: none;
-}
-.comparison-light.cold-light {
-  right: -20%;
-  background: radial-gradient(ellipse at center, #dceaff75, transparent 70%);
-}
-.comparison-light.warm-light {
-  left: -20%;
-  background: radial-gradient(ellipse at center, #ffdb9a8f, transparent 73%);
-}
-
 @media (prefers-reduced-motion: no-preference) {
   html[data-opening="pending"] .opening-content svg path {
     stroke: #c4a571;
     stroke-width: 1.1;
     animation: opening-edge 460ms cubic-bezier(.22,.75,.28,1) both;
   }
-  :is(.menu-panel, .contact-panel)[open] { animation: dialog-surface 165ms cubic-bezier(.2,.72,.28,1) both; }
-  :is(.menu-panel, .contact-panel)[open]::backdrop { animation: dialog-backdrop 140ms ease-out both; }
+
+
   :is(.button, .quick a, .rail a, .packages a, .inline-action, .footer a, .header-contact, .menu-toggle, .channels a, .close):active {
     filter: brightness(.9);
   }
@@ -173,7 +154,39 @@ html[data-opening="error"] .opening-actions { display: flex; }
   82% { stroke-dasharray: 150 190; stroke-opacity: .85; }
   to { stroke-dasharray: 150 190; stroke-opacity: 0; }
 }
-@keyframes dialog-surface { from { opacity: .46; transform: translateY(5px); } to { opacity: 1; transform: none; } }
-@keyframes dialog-backdrop { from { opacity: .35; } to { opacity: 1; } }
-
 html[data-font-fallback] { font-family: "Segoe UI", sans-serif; }
+
+.facade-camera,.facade-apertures,.room-sightline{position:absolute;inset:0;pointer-events:none}
+.facade-apertures{clip-path:url(#balcony-pane-wide);overflow:hidden}
+.aperture-defs{position:absolute}
+@media(max-width:900px){.facade-apertures{clip-path:url(#balcony-pane-slim)}}
+@media(prefers-reduced-motion:reduce){.facade-apertures{display:none}}
+/* A fixed glass facade gives way to the approaching cut through the building.
+   Only active when the same three-chapter composition actually fits. */
+html[data-scroll-chapters] .hero{position:sticky;top:-57svh}
+html[data-scroll-chapters] [data-story-scene]:not([data-story-current]){pointer-events:none}
+.comparison-photo>div,.gallery-photo{overflow:hidden}
+html:has(dialog[open]){overflow:hidden;padding-inline-end:var(--scroll-gap,0px)}
+:is(.menu-panel,.contact-panel){overscroll-behavior:contain}
+@media (prefers-reduced-motion:no-preference){
+ .header{transition:padding-block .19s ease-out,background-color .19s ease-out}
+ dialog:is(.menu-panel,.contact-panel){opacity:0;transform:translateY(7px) scale(.99);
+   transition:opacity .15s,transform .18s cubic-bezier(.2,.72,.28,1),overlay .18s allow-discrete,display .18s allow-discrete;}
+ dialog:is(.menu-panel,.contact-panel)[open]{opacity:1;transform:none}
+ dialog::backdrop{opacity:0;transition:opacity .15s,overlay .18s allow-discrete,display .18s allow-discrete}
+ dialog[open]::backdrop{opacity:1}
+ @starting-style{dialog:is(.menu-panel,.contact-panel)[open]{opacity:0;transform:translateY(7px) scale(.99)}dialog[open]::backdrop{opacity:0}}
+ @media (hover:hover) and (pointer:fine){
+  html[data-pointer=mouse] .comparison-photo>div::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;box-shadow:inset 0 0 0 2px #c5dcea80;transition:opacity .2s}
+  html[data-pointer=mouse] .comparison-photo>div:last-child::after{box-shadow:inset 0 0 0 2px #dfc7a185}
+  html[data-pointer=mouse] .comparison-photo>div:hover::after{opacity:1}
+  html[data-pointer=mouse] .gallery-photo,html[data-pointer=mouse] .material-detail img{transition:scale .3s ease-out}
+  html[data-pointer=mouse] .gallery-item:hover .gallery-photo{scale:1.025}
+  html[data-pointer=mouse] .material-detail:hover img{scale:1.075}
+  html[data-pointer=mouse] .material-scene:hover .material-bg{background:radial-gradient(ellipse at 42% 23%,#f6f7fa,#9ea9b7)}
+  html[data-pointer=mouse] .quick a:hover .quick-icon{scale:1.09}
+  .quick-icon{transition:scale .18s ease-out}
+ }
+}
+
+.price-list dt,.packages a>span,.review-grid blockquote,.process li{min-width:0;overflow-wrap:anywhere}

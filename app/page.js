@@ -3,8 +3,31 @@ import { Estimate, Menu } from './interface';
 import { Icon } from './pictogram';
 import { demoReviews, packages, prices, steps } from './content';
 import { contacts } from './contacts';
-import { GalleryLight, HeroLight, OpeningScreen, ProfileLight } from './motion-art';
+import { GalleryLight, OpeningScreen, ProfileLight } from './motion-art';
 import { MotionController } from './motion-controller';
+
+// Tracings of the clear openings, in the coordinates of the two supplied photographs.
+// Keep opaque jambs, slabs and the foreground railing on the architectural plate.
+const apertures = {
+  wide: [900, 376.5, [
+    [[392,135],[425,128],[425,239],[392,240]], [[438,126],[519,112],[519,236],[438,239]],
+    [[532,110],[635,94],[635,232],[532,235]], [[647,93],[679,87],[679,230],[647,231]],
+    [[688,86],[716,82],[716,229],[688,230]],
+  ]],
+  slim: [350,525,[
+    [[98,296],[156,283],[156,337],[98,351]], [[164,283],[244,265],[244,325],[164,337]],
+    [[98,358],[156,344],[156,386],[98,389]], [[176,345],[244,331],[244,381],[176,385]],
+  ]],
+};
+function FacadeView() {
+  const view = <picture><source media="(max-width: 900px)" srcSet={heroMobile.srcSet} sizes={heroMobile.sizes} /><img {...heroDesktop} /></picture>;
+  return <div className="facade-camera" aria-hidden="true">{view}
+    <svg className="aperture-defs" width="0" height="0"><defs>{Object.entries(apertures).map(([id,[w,h,polys]]) =>
+      <clipPath key={id} id={'balcony-pane-'+id} clipPathUnits="objectBoundingBox">{polys.map((poly,i) =>
+        <polygon key={i} points={poly.map(([x,y])=>[x/w,y/h].join(',')).join(' ')} />)}</clipPath>)}</defs></svg>
+    <div className="facade-apertures"><div className="room-sightline">{view}</div></div>
+  </div>;
+}
 
 function Brand({ labelled = false }) {
   return <span className="brand">
@@ -69,11 +92,7 @@ export default function Home() {
         <div className="hero-word" data-object-id="hero-wordmark" aria-hidden="true">БАЛКОН</div>
         <div className="hero-pavement" data-layer-id="hero-support" />
         <div className="hero-image" data-object-id="hero-architecture">
-          <picture>
-            <source media="(max-width: 900px)" srcSet={heroMobile.srcSet} sizes={heroMobile.sizes} />
-            <img {...heroDesktop} />
-          </picture>
-          <HeroLight />
+          <FacadeView />
         </div>
         <div className="hero-copy" data-object-id="hero-copy">
           <h1 id="hero-title">Остекление<br /><span>и отделка</span><br />балконов</h1>
@@ -95,8 +114,8 @@ export default function Home() {
           <div className="rail"><a href="#services">Остекление</a><a href="#insulation">Утепление</a><a href="#finish">Отделка</a></div>
           <h2 className="balanced">Холодное и тёплое <em>остекление</em></h2>
           <div className="comparison-photo" data-layer-id="glazing-diptych">
-            <div data-object-id="cold-glazing" data-poster="pending" data-preview="cold"><SceneImage kind="cold" sizes="(max-width: 1100px) 46vw, 530px" alt="Лоджия с холодным остеклением и бетонным парапетом" /><span className="comparison-light cold-light" data-motion-track="cold" aria-hidden="true" /></div>
-            <div data-object-id="warm-glazing" data-poster="pending" data-preview="warm"><SceneImage kind="warm" sizes="(max-width: 1100px) 46vw, 530px" alt="Утеплённая лоджия с отделкой пола и креслом" /><span className="comparison-light warm-light" data-motion-track="warm" aria-hidden="true" /></div>
+            <div data-object-id="cold-glazing" data-poster="pending" data-preview="cold"><SceneImage kind="cold" sizes="(max-width: 1100px) 46vw, 530px" alt="Лоджия с холодным остеклением и бетонным парапетом" /></div>
+            <div data-object-id="warm-glazing" data-poster="pending" data-preview="warm"><SceneImage kind="warm" sizes="(max-width: 1100px) 46vw, 530px" alt="Утеплённая лоджия с отделкой пола и креслом" /></div>
           </div>
           <div className="comparison-text">
             <div><h3>Холодное</h3><p>Защищает от осадков, ветра и пыли. Подходит для хранения и сезонного использования.</p><a className="inline-action" href="#estimate" data-service="Холодное остекление" data-intent="Подобрать остекление">Подобрать холодное <Icon /></a></div>
