@@ -158,5 +158,39 @@
       "delivery to external messengers"
     ],
     "performanceNote": "On local software-rendered Chromium the 390px fixed-distance stress p95 was 66.6–66.7 ms vs 33.4 ms originally. Different natural-flow vs held scenes are reached by that input. Median was 16.7 ms; no claim of universal improvement. Private report includes a separate all-assets-warm, same-scenes comparison."
+  },
+  "performanceOptimization": {
+    "version": "1.0",
+    "route": "/",
+    "deployment": "Next.js 16.5.0 App Router static prerender served by next start; existing Turbopack build and image optimizer unchanged",
+    "fonts": {
+      "price-currency-glyph": {
+        "master": "node_modules/@fontsource-variable/onest/files/onest-latin-ext-wght-normal.woff2",
+        "package": "@fontsource-variable/onest@5.3.2",
+        "masterSha256": "14e7d3079b75860e2ab50efc6c318c398fdb46ede9b56e625f12ae70a3c5d9a4",
+        "derivative": "app/fonts/onest-ruble.woff2",
+        "format": "WOFF2",
+        "unicode": [
+          "U+20BD"
+        ],
+        "sha256": "7408bbc2ea42f551f9725fa50ed65c1e2a01207c9a8f7d5efc17bf38ab9e3a21",
+        "originalBytes": 28452,
+        "bytes": 1080,
+        "recipe": "python checks/subset-onest-ruble.py",
+        "treatment": "Unmodified Onest variable outline, advance, hint instructions, and axis; full Fontsource face remains in the CSS fallback path",
+        "consumers": [
+          "app/style.css",
+          "all existing Onest price labels"
+        ],
+        "cache": "Existing Next.js content-hashed immutable bundle media; unchanged Fontsource delivery for glyphs used by alternate organization copy",
+        "fallback": "CSS can use the same full Onest face if the derivative fails, preserving the existing site startup fallback for actual Onest failures"
+      }
+    },
+    "preserved": [
+      "all 12 web media files and 8 source masters",
+      "all existing typography, original form and localized content",
+      "GSAP 3.15.1, ScrollTrigger, original facade and sticky story",
+      "existing startup/responsive image/route/cache behavior"
+    ]
   }
 }

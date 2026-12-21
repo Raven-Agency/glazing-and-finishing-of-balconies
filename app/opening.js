@@ -126,10 +126,12 @@ async function prepareOpening(hero, signal) {
   }, signal);
   const fonts = async () => {
     const query = '650 24px "Onest Variable"';
-    const samples = ['Остекление и отделка балконов', 'Onest', '₽'];
+    // The currency face is selected by CSS, including its unchanged full-font
+    // fallback if the small file fails. Explicit probes are for the approved hero type.
+    const samples = ['Остекление и отделка балконов', 'Onest'];
     await untilAborted(Promise.all(samples.map(sample => document.fonts.load(query, sample))), limit);
     await untilAborted(document.fonts.ready, limit);
-    const failed = [...document.fonts].some(font => font.family.includes('Onest') && font.status === 'error');
+    const failed = [...document.fonts].some(font => font.family.replace(/["']/g,'') === 'Onest Variable' && font.status === 'error');
     if (failed || !samples.every(sample => document.fonts.check(query, sample))) {
       throw new Error('Onest unavailable');
     }

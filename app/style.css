@@ -1,3 +1,12 @@
+/* The original Onest currency glyph; full Fontsource unicode ranges are retained. */
+@font-face {
+ font-family:'Onest Ruble';
+ src:url('./fonts/onest-ruble.woff2') format('woff2');
+ font-style:normal;
+ font-display:swap;
+ font-weight:100 900;
+ unicode-range:U+20BD;
+}
 :root{color-scheme:light;--ink:#151619;--carbon:#111;--steel:#a1aab0;--cream:#d6c49a;--white:#fdfeff;--outline:#515153;--pad:clamp(20px,5vw,82px);font-family:'Onest Variable','Segoe UI',sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;color:var(--ink);background:var(--carbon)}
@@ -74,6 +83,9 @@ html{--header-clearance:60px;scroll-padding-top:var(--header-clearance)}
 .price-list{margin:12px 0 19px}
 .price-list div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:baseline;border-bottom:1px solid #515153;padding:10px 0}
 .price-list dt,.price-list dd{font-size:clamp(12px,1.15vw,16px);line-height:1.25}
+/* Only the existing price labels select the slice. The normal startup and
+   the existing global fallback keep the original font stack. */
+html:not([data-font-fallback]) .price-list dd{font-family:'Onest Ruble','Onest Variable','Segoe UI',sans-serif}
 .price-list dd{margin:0;text-align:right;font-weight:660;font-variant-numeric:tabular-nums}
 .material-grid{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;max-width:1050px;gap:clamp(24px,6vw,94px);margin:clamp(28px,6vw,84px) auto 0}
 .material-scene{position:relative;min-height:clamp(275px,42vw,540px)}
