@@ -1,0 +1,112 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "geometry": [
+      [
+        "hero",
+        0,
+        900
+      ],
+      [
+        "services",
+        883,
+        1901
+      ],
+      [
+        "works",
+        2215,
+        3372
+      ],
+      [
+        "pricing",
+        3372,
+        4239
+      ],
+      [
+        "materials",
+        4239,
+        5308
+      ],
+      [
+        "process",
+        5308,
+        5881
+      ],
+      [
+        "estimate",
+        5881,
+        6627
+      ],
+      [
+        "reviews",
+        6627,
+        7172
+      ],
+      [
+        "contacts",
+        7172,
+        7490
+      ]
+    ],
+    "changedPixels": 0,
+    "totalPixels": 10785600
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "geometry": [
+      [
+        "hero",
+        0,
+        844
+      ],
+      [
+        "services",
+        827,
+        1406
+      ],
+      [
+        "works",
+        1771,
+        2690
+      ],
+      [
+        "pricing",
+        2690,
+        3567
+      ],
+      [
+        "materials",
+        3567,
+        4497
+      ],
+      [
+        "process",
+        4497,
+        5139
+      ],
+      [
+        "estimate",
+        5139,
+        6022
+      ],
+      [
+        "reviews",
+        6022,
+        6503
+      ],
+      [
+        "contacts",
+        6503,
+        6985
+      ]
+    ],
+    "changedPixels": 0,
+    "totalPixels": 2724150
+  }
+]

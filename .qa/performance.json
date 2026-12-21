@@ -1,0 +1,245 @@
+[
+  {
+    "device": {
+      "label": "Desktop",
+      "width": 1440,
+      "height": 900,
+      "cpu": 1,
+      "bandwidth": 1250000,
+      "latency": 25
+    },
+    "mode": "cold",
+    "lcp": 636,
+    "cls": 0.006895883969907407,
+    "longTasks": [
+      50
+    ],
+    "events": [],
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 7762,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 49798,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 72490,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 4465,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 3815,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/1qymac4xm38mw.js",
+        "transfer": 8717,
+        "body": 8417
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "bytes": 104534
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 4820
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Desktop",
+      "width": 1440,
+      "height": 900,
+      "cpu": 1,
+      "bandwidth": 1250000,
+      "latency": 25
+    },
+    "mode": "warm",
+    "lcp": 160,
+    "cls": 0,
+    "longTasks": [],
+    "events": [],
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 0,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 0,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 0,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 0,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 0,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/1qymac4xm38mw.js",
+        "transfer": 0,
+        "body": 8417
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 300
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Mobile",
+      "width": 390,
+      "height": 844,
+      "cpu": 4,
+      "bandwidth": 200000,
+      "latency": 100
+    },
+    "mode": "cold",
+    "lcp": 1028,
+    "cls": 0.0015308991590111034,
+    "longTasks": [
+      311,
+      97
+    ],
+    "events": [
+      112,
+      112,
+      112,
+      56,
+      16
+    ],
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 7762,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 72490,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 49798,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 4465,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 3815,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/1qymac4xm38mw.js",
+        "transfer": 8717,
+        "body": 8417
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-mobile.webp",
+        "bytes": 31654
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 4820
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Mobile",
+      "width": 390,
+      "height": 844,
+      "cpu": 4,
+      "bandwidth": 200000,
+      "latency": 100
+    },
+    "mode": "warm",
+    "lcp": 344,
+    "cls": 0,
+    "longTasks": [],
+    "events": [
+      48,
+      48,
+      48
+    ],
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 0,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 0,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 0,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 0,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 0,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/1qymac4xm38mw.js",
+        "transfer": 0,
+        "body": 8417
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-mobile.webp",
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 300
+      }
+    ]
+  }
+]

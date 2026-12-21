@@ -1,0 +1,50 @@
+[
+  {
+    "name": "desktop",
+    "cpu": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "frames": {
+      "count": 174,
+      "p50": 16.699999999999818,
+      "p95": 16.799999999999727,
+      "max": 16.800000000000182,
+      "longTasks": []
+    },
+    "delta": {
+      "LayoutCount": 4,
+      "RecalcStyleCount": 94,
+      "LayoutDuration": 0.0006319999999999937,
+      "RecalcStyleDuration": 0.008602000000000005,
+      "ScriptDuration": 0.042603999999999996,
+      "TaskDuration": 0.20283099999999998,
+      "JSHeapUsedSize": 372708
+    }
+  },
+  {
+    "name": "mobile",
+    "cpu": 4,
+    "viewport": {
+      "width": 390,
+      "height": 664
+    },
+    "frames": {
+      "count": 174,
+      "p50": 16.699999999999818,
+      "p95": 16.799999999999727,
+      "max": 16.800000000000182,
+      "longTasks": []
+    },
+    "delta": {
+      "LayoutCount": 6,
+      "RecalcStyleCount": 93,
+      "LayoutDuration": 0.006464999999999943,
+      "RecalcStyleDuration": 0.05709500000000001,
+      "ScriptDuration": 0.342501,
+      "TaskDuration": 1.2928390000000003,
+      "JSHeapUsedSize": 311844
+    }
+  }
+]

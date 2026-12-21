@@ -1,0 +1,209 @@
+[
+  {
+    "name": "delayed-font",
+    "result": {
+      "before": {
+        "opening": "pending",
+        "poster": "pending",
+        "active": 0
+      },
+      "after": {
+        "opening": "ready",
+        "architecture": "ready",
+        "controls": "ready",
+        "font": "ready",
+        "scene": "loading",
+        "poster": "pending",
+        "active": 1
+      }
+    }
+  },
+  {
+    "name": "optimized-image-error",
+    "result": {
+      "opening": "ready",
+      "architecture": "fallbackReady",
+      "controls": "ready",
+      "font": "ready",
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "both-image-sources-error",
+    "result": {
+      "before": {
+        "opening": "error",
+        "architecture": "failed",
+        "controls": "ready",
+        "font": "ready",
+        "poster": "pending",
+        "active": 0
+      },
+      "after": {
+        "opening": "fallback",
+        "architecture": "failed",
+        "controls": "ready",
+        "font": "ready",
+        "scene": "loading",
+        "poster": "pending",
+        "active": 0
+      }
+    }
+  },
+  {
+    "name": "font-error",
+    "result": {
+      "opening": "ready",
+      "architecture": "ready",
+      "controls": "ready",
+      "font": "fallbackReady",
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "delayed-lower",
+    "result": {
+      "initial": {
+        "opening": "ready",
+        "architecture": "ready",
+        "controls": "ready",
+        "font": "ready",
+        "scene": "loading",
+        "poster": "pending",
+        "active": 0
+      },
+      "after": {
+        "opening": "ready",
+        "architecture": "ready",
+        "controls": "ready",
+        "font": "ready",
+        "scene": "ready",
+        "active": 0
+      }
+    }
+  },
+  {
+    "name": "lower-image-error",
+    "result": {
+      "opening": "ready",
+      "architecture": "ready",
+      "controls": "ready",
+      "font": "ready",
+      "scene": "fallbackReady",
+      "poster": "fallback",
+      "active": 0
+    }
+  },
+  {
+    "name": "resize-during-boot",
+    "result": {
+      "before": {
+        "opening": "pending",
+        "poster": "pending",
+        "active": 0
+      },
+      "after": {
+        "opening": "ready",
+        "architecture": "ready",
+        "controls": "ready",
+        "font": "ready",
+        "scene": "ready",
+        "active": 0
+      }
+    }
+  },
+  {
+    "name": "anchor",
+    "result": {
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "no-script",
+    "result": {
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "chunk-error",
+    "result": {
+      "before": {
+        "opening": "pending",
+        "poster": "pending",
+        "active": 0
+      },
+      "after": {
+        "opening": "unavailable",
+        "poster": "pending",
+        "active": 0
+      }
+    }
+  },
+  {
+    "name": "back-forward",
+    "result": {
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "reduced",
+    "result": {
+      "opening": "ready",
+      "architecture": "ready",
+      "controls": "ready",
+      "font": "ready",
+      "poster": "pending",
+      "active": 0
+    }
+  },
+  {
+    "name": "older-abort-api",
+    "result": {
+      "opening": "ready",
+      "architecture": "ready",
+      "controls": "ready",
+      "font": "ready",
+      "scene": "ready",
+      "active": 0
+    }
+  },
+  {
+    "name": "native-touch",
+    "result": [
+      {
+        "y": 265,
+        "coarse": true,
+        "opacity": 0
+      },
+      {
+        "y": 530,
+        "coarse": true,
+        "opacity": 0
+      },
+      {
+        "y": 795,
+        "coarse": true,
+        "opacity": 0
+      },
+      {
+        "y": 1060,
+        "coarse": true,
+        "opacity": 0
+      },
+      {
+        "y": 1325,
+        "coarse": true,
+        "opacity": 0
+      }
+    ]
+  },
+  {
+    "name": "desktop-controls",
+    "result": "hover/leave, desktop reveal, dialog opening and focus restoration"
+  }
+]

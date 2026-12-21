@@ -1,0 +1,92 @@
+[
+  {
+    "width": 1440,
+    "reduced": false,
+    "observations": [
+      {
+        "id": "services",
+        "start": 0,
+        "end": 1180,
+        "intermediate": 28
+      },
+      {
+        "id": "works",
+        "start": 0,
+        "end": 2368,
+        "intermediate": 42
+      },
+      {
+        "id": "prices",
+        "start": 0,
+        "end": 3565,
+        "intermediate": 53
+      },
+      {
+        "id": "contacts",
+        "start": 0,
+        "end": 6783,
+        "intermediate": 76
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reduced": false,
+    "observations": [
+      {
+        "id": "services",
+        "start": 0,
+        "end": 1106,
+        "intermediate": 27
+      },
+      {
+        "id": "works",
+        "start": 0,
+        "end": 2220,
+        "intermediate": 41
+      },
+      {
+        "id": "prices",
+        "start": 0,
+        "end": 3342,
+        "intermediate": 51
+      },
+      {
+        "id": "contacts",
+        "start": 0,
+        "end": 6793,
+        "intermediate": 76
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "reduced": true,
+    "observations": [
+      {
+        "id": "services",
+        "start": 0,
+        "end": 827,
+        "intermediate": 0
+      },
+      {
+        "id": "works",
+        "start": 0,
+        "end": 1771,
+        "intermediate": 0
+      },
+      {
+        "id": "prices",
+        "start": 0,
+        "end": 2690,
+        "intermediate": 0
+      },
+      {
+        "id": "contacts",
+        "start": 0,
+        "end": 6141,
+        "intermediate": 0
+      }
+    ]
+  }
+]

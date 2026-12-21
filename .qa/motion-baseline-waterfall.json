@@ -1,0 +1,2216 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            422,
+            468,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            1247,
+            1717,
+            1060
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            2482,
+            3116,
+            666
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2999,
+            3035,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            3042,
+            3078,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            4653,
+            5177,
+            535
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            4701,
+            4841,
+            140
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+          true,
+          1269
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=384&q=75",
+          true,
+          273
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=750&q=75",
+          true,
+          648
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=384&q=75",
+          true,
+          273
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fprofile.webp&w=3840&q=75",
+          false,
+          0
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fdetail.webp&w=3840&q=75",
+          false,
+          0
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": true,
+      "touch": 10,
+      "height": 900
+    },
+    "baseline": [
+      [
+        "services",
+        883,
+        0
+      ],
+      [
+        "insulation",
+        2002,
+        0
+      ],
+      [
+        "finish",
+        2002,
+        0
+      ],
+      [
+        "works",
+        2215,
+        0
+      ],
+      [
+        "prices",
+        3372,
+        0
+      ],
+      [
+        "materials",
+        4239,
+        0
+      ],
+      [
+        "process",
+        5308,
+        0
+      ],
+      [
+        "estimate",
+        5881,
+        0
+      ],
+      [
+        "reviews",
+        6590,
+        37
+      ],
+      [
+        "contacts",
+        6590,
+        582
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 20,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108415.567507,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 556,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108416.129555,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 93,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108416.226153,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 13,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+        "start": 108416.130352,
+        "priority": "High",
+        "type": "Image",
+        "duration": 160,
+        "bytes": 104665
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108416.129855,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 96,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108416.130125,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 97,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108416.130185,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 110,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108416.130061,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 111,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108416.130277,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 113,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108416.129951,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 115,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108416.233657,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 14,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108416.249639,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108416.315902,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108416.348141,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 24,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108416.34801,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 25,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+        "start": 108416.348224,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 28,
+        "bytes": 17664
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+        "start": 108416.348334,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 28,
+        "bytes": 19886
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=384&q=75",
+        "start": 108416.348423,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 29,
+        "bytes": 14554
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=750&q=75",
+        "start": 108416.348963,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 29,
+        "bytes": 45546
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=384&q=75",
+        "start": 108416.34928,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 30,
+        "bytes": 17377
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=640&q=75",
+        "start": 108416.992116,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 8,
+        "bytes": 35665
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108416.992246,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 8,
+        "bytes": 5955
+      }
+    ]
+  },
+  {
+    "w": 1366,
+    "h": 768,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            374,
+            420,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            1103,
+            1572,
+            1060
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            2313,
+            2914,
+            632
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2799,
+            2835,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            2842,
+            2878,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            4406,
+            4930,
+            538
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            4459,
+            4599,
+            140
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+          true,
+          1203
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=384&q=75",
+          true,
+          259
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=640&q=75",
+          true,
+          614
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=384&q=75",
+          true,
+          259
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fprofile.webp&w=3840&q=75",
+          false,
+          0
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fdetail.webp&w=3840&q=75",
+          false,
+          0
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": true,
+      "touch": 10,
+      "height": 768
+    },
+    "baseline": [
+      [
+        "services",
+        751,
+        0
+      ],
+      [
+        "insulation",
+        1852,
+        0
+      ],
+      [
+        "finish",
+        1852,
+        0
+      ],
+      [
+        "works",
+        2054,
+        0
+      ],
+      [
+        "prices",
+        3164,
+        0
+      ],
+      [
+        "materials",
+        4008,
+        0
+      ],
+      [
+        "process",
+        5056,
+        0
+      ],
+      [
+        "estimate",
+        5606,
+        0
+      ],
+      [
+        "reviews",
+        6340,
+        0
+      ],
+      [
+        "contacts",
+        6415,
+        454
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 20,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108417.188149,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 7,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108417.200822,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 10,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+        "start": 108417.201623,
+        "priority": "High",
+        "type": "Image",
+        "duration": 12,
+        "bytes": 104665
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108417.214074,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 5,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108417.201032,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 11,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108417.201381,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 14,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108417.201444,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 17,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108417.201553,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 17,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108417.201293,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 19,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108417.201111,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 22,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108417.221019,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108417.234454,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+        "start": 108417.323947,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 16,
+        "bytes": 17664
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108417.294214,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108417.323856,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 17,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108417.323637,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 17,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+        "start": 108417.32491,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 19886
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=640&q=75",
+        "start": 108417.325505,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 35458
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=384&q=75",
+        "start": 108417.325316,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 14554
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=384&q=75",
+        "start": 108417.325622,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 19,
+        "bytes": 17377
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108417.894984,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 6,
+        "bytes": 5955
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=640&q=75",
+        "start": 108417.894835,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 7,
+        "bytes": 35665
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "h": 720,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            352,
+            398,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            966,
+            1435,
+            1060
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            2149,
+            2712,
+            592
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2600,
+            2636,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            2643,
+            2679,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            4141,
+            4663,
+            541
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            4199,
+            4339,
+            140
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+          true,
+          1128
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+          true,
+          455
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+          true,
+          243
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=640&q=75",
+          true,
+          576
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+          true,
+          243
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fprofile.webp&w=3840&q=75",
+          false,
+          0
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fdetail.webp&w=3840&q=75",
+          false,
+          0
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": true,
+      "touch": 10,
+      "height": 720
+    },
+    "baseline": [
+      [
+        "services",
+        703,
+        0
+      ],
+      [
+        "insulation",
+        1709,
+        0
+      ],
+      [
+        "finish",
+        1709,
+        0
+      ],
+      [
+        "works",
+        1900,
+        0
+      ],
+      [
+        "prices",
+        2953,
+        0
+      ],
+      [
+        "materials",
+        3765,
+        0
+      ],
+      [
+        "process",
+        4781,
+        0
+      ],
+      [
+        "estimate",
+        5307,
+        0
+      ],
+      [
+        "reviews",
+        6025,
+        0
+      ],
+      [
+        "contacts",
+        6119,
+        411
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 20,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108418.088356,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 6,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108418.099686,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 7,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-facade-v3.webp&w=1920&q=75",
+        "start": 108418.100394,
+        "priority": "High",
+        "type": "Image",
+        "duration": 7,
+        "bytes": 104665
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108418.111657,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 6,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108418.09998,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 8,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108418.10029,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 12,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108418.10023,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 12,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108418.100348,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 13,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108418.100067,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 18,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108418.100156,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 18,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108418.118452,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 3,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108418.130925,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108418.190765,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=640&q=75",
+        "start": 108418.220462,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 12,
+        "bytes": 17664
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108418.219908,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 13,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108418.220097,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 14,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=640&q=75",
+        "start": 108418.22072,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 13,
+        "bytes": 19886
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+        "start": 108418.220979,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 16,
+        "bytes": 7689
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=640&q=75",
+        "start": 108418.221202,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 16,
+        "bytes": 35458
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+        "start": 108418.221431,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 8710
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108418.793768,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 6,
+        "bytes": 5955
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=640&q=75",
+        "start": 108418.79368,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 6,
+        "bytes": 35665
+      }
+    ]
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            415,
+            461,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            1190,
+            1496,
+            691
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            2078,
+            2416,
+            355
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2317,
+            2353,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            2360,
+            2396,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            3607,
+            3920,
+            358
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            3570,
+            3668,
+            97
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+          true,
+          499
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+          true,
+          353
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+          true,
+          353
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+          true,
+          145
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+          true,
+          345
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+          true,
+          145
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+          true,
+          322
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+          true,
+          160
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": false,
+      "touch": 1,
+      "height": 1024
+    },
+    "baseline": [
+      [
+        "services",
+        1007,
+        0
+      ],
+      [
+        "insulation",
+        1725,
+        0
+      ],
+      [
+        "finish",
+        1725,
+        0
+      ],
+      [
+        "works",
+        1882,
+        0
+      ],
+      [
+        "prices",
+        2605,
+        0
+      ],
+      [
+        "materials",
+        3324,
+        0
+      ],
+      [
+        "process",
+        4028,
+        0
+      ],
+      [
+        "estimate",
+        4546,
+        0
+      ],
+      [
+        "reviews",
+        4785,
+        369
+      ],
+      [
+        "contacts",
+        4785,
+        708
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 22,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108418.955962,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 7,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108418.975092,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 8,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+        "start": 108418.976031,
+        "priority": "High",
+        "type": "Image",
+        "duration": 9,
+        "bytes": 31781
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108418.98666,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 5,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108418.975527,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 8,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108418.975764,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 11,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108418.975957,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 14,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108418.97584,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 14,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108418.975626,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 20,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108418.975701,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 17,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108418.995689,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108419.014829,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 5,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108419.122651,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 14,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+        "start": 108419.123327,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 14,
+        "bytes": 10059
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108419.122344,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 15,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108419.095249,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+        "start": 108419.123764,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 21,
+        "bytes": 15440
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+        "start": 108419.122807,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 24,
+        "bytes": 9017
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+        "start": 108419.123534,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 23,
+        "bytes": 7689
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+        "start": 108419.124351,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 24,
+        "bytes": 16359
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+        "start": 108419.124122,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 24,
+        "bytes": 8710
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108419.124474,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 24,
+        "bytes": 5955
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            243,
+            289,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            1014,
+            1169,
+            350
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            1984,
+            2280,
+            350
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2183,
+            2219,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            2226,
+            2262,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            3767,
+            4033,
+            322
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            4066,
+            4185,
+            119
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+          true,
+          390
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+          true,
+          179
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+          true,
+          179
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+          true,
+          171
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+          true,
+          366
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+          true,
+          171
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+          true,
+          327
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fdetail.webp&w=3840&q=75",
+          false,
+          0
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": false,
+      "touch": 1,
+      "height": 844
+    },
+    "baseline": [
+      [
+        "services",
+        827,
+        0
+      ],
+      [
+        "insulation",
+        1555,
+        0
+      ],
+      [
+        "finish",
+        1642,
+        0
+      ],
+      [
+        "works",
+        1771,
+        0
+      ],
+      [
+        "prices",
+        2690,
+        0
+      ],
+      [
+        "materials",
+        3567,
+        0
+      ],
+      [
+        "process",
+        4497,
+        0
+      ],
+      [
+        "estimate",
+        5139,
+        0
+      ],
+      [
+        "reviews",
+        6022,
+        0
+      ],
+      [
+        "contacts",
+        6141,
+        362
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 21,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108419.86202,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 8,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108419.87804,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 8,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+        "start": 108419.878738,
+        "priority": "High",
+        "type": "Image",
+        "duration": 9,
+        "bytes": 31781
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108419.889208,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 5,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108419.878321,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 9,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108419.878524,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 11,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108419.878574,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 18,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108419.878676,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 18,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108419.878393,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 22,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108419.878451,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 19,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108419.895708,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 6,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108419.911212,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 5,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108419.994132,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+        "start": 108420.027286,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 13,
+        "bytes": 9017
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108420.026599,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 15,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+        "start": 108420.027388,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 14,
+        "bytes": 10059
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108420.02718,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 15,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+        "start": 108420.027584,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 15440
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+        "start": 108420.027516,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 18,
+        "bytes": 7689
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+        "start": 108420.027646,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 19,
+        "bytes": 8710
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+        "start": 108420.027706,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 20,
+        "bytes": 16359
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108420.653046,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 5,
+        "bytes": 5955
+      }
+    ]
+  },
+  {
+    "w": 360,
+    "h": 740,
+    "targets": {
+      "entries": [
+        [
+          ".hero-cta",
+          [
+            229,
+            275,
+            210
+          ]
+        ],
+        [
+          ".comparison-photo",
+          [
+            910,
+            1052,
+            320
+          ]
+        ],
+        [
+          ".gallery-main .gallery-photo",
+          [
+            1887,
+            2158,
+            320
+          ]
+        ],
+        [
+          ".image-labels span:first-child",
+          [
+            2062,
+            2098,
+            139
+          ]
+        ],
+        [
+          ".image-labels span:last-child",
+          [
+            2105,
+            2141,
+            139
+          ]
+        ],
+        [
+          ".material-object",
+          [
+            3644,
+            3910,
+            294
+          ]
+        ],
+        [
+          ".material-detail",
+          [
+            3943,
+            4051,
+            109
+          ]
+        ]
+      ],
+      "images": [
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+          true,
+          360
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+          true,
+          32
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+          true,
+          165
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+          true,
+          165
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+          true,
+          158
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+          true,
+          338
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+          true,
+          158
+        ],
+        [
+          "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+          true,
+          302
+        ],
+        [
+          "/_next/image?url=%2Fmedia%2Fdetail.webp&w=3840&q=75",
+          false,
+          0
+        ]
+      ],
+      "fonts": [
+        [
+          "Onest Variable",
+          "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116"
+        ],
+        [
+          "Onest Variable",
+          "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        ],
+        [
+          "Onest Variable",
+          "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        ]
+      ],
+      "fine": false,
+      "touch": 1,
+      "height": 740
+    },
+    "baseline": [
+      [
+        "services",
+        723,
+        0
+      ],
+      [
+        "insulation",
+        1457,
+        0
+      ],
+      [
+        "finish",
+        1545,
+        0
+      ],
+      [
+        "works",
+        1674,
+        0
+      ],
+      [
+        "prices",
+        2555,
+        0
+      ],
+      [
+        "materials",
+        3444,
+        0
+      ],
+      [
+        "process",
+        4384,
+        0
+      ],
+      [
+        "estimate",
+        5046,
+        0
+      ],
+      [
+        "reviews",
+        5946,
+        0
+      ],
+      [
+        "contacts",
+        6168,
+        259
+      ],
+      [
+        "top",
+        0,
+        0
+      ]
+    ],
+    "initialCount": 21,
+    "waterfall": [
+      {
+        "url": "http://127.0.0.1:3917/",
+        "start": 108420.795477,
+        "priority": "VeryHigh",
+        "type": "Document",
+        "duration": 6,
+        "bytes": 11901
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0vp1wc3utq061.css",
+        "start": 108420.808218,
+        "priority": "VeryHigh",
+        "type": "Stylesheet",
+        "duration": 8,
+        "bytes": 6220
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fhero-mobile.webp&w=640&q=75",
+        "start": 108420.808865,
+        "priority": "High",
+        "type": "Image",
+        "duration": 9,
+        "bytes": 31781
+      },
+      {
+        "url": "http://127.0.0.1:3917/media/hero-pavement.webp",
+        "start": 108420.819488,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 6,
+        "bytes": 4801
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 108420.808469,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 9,
+        "bytes": 7859
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 108420.808699,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 13,
+        "bytes": 4562
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 108420.808777,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 14,
+        "bytes": 3911
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/1qymac4xm38mw.js",
+        "start": 108420.808822,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 15,
+        "bytes": 8814
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 108420.808644,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 20,
+        "bytes": 49934
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 108420.808555,
+        "priority": "Low",
+        "type": "Script",
+        "duration": 23,
+        "bytes": 72637
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 108420.825651,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 5,
+        "bytes": 34060
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 108420.839833,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 3,
+        "bytes": 16160
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 108420.888107,
+        "priority": "VeryHigh",
+        "type": "Font",
+        "duration": 4,
+        "bytes": 28752
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwindow.webp&w=32&q=75",
+        "start": 108420.915464,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 11,
+        "bytes": 1014
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fcold.webp&w=384&q=75",
+        "start": 108420.916158,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 11,
+        "bytes": 9017
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwarm.webp&w=384&q=75",
+        "start": 108420.916471,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 11,
+        "bytes": 10059
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fmeasure.webp&w=32&q=75",
+        "start": 108420.915783,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 12,
+        "bytes": 1071
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Frest.webp&w=256&q=75",
+        "start": 108420.916554,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 12,
+        "bytes": 7689
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fwork.webp&w=384&q=75",
+        "start": 108420.916628,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 13,
+        "bytes": 15440
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fstorage.webp&w=256&q=75",
+        "start": 108420.916688,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 16,
+        "bytes": 8710
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fprofile.webp&w=384&q=75",
+        "start": 108420.916741,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 16,
+        "bytes": 16359
+      },
+      {
+        "url": "http://127.0.0.1:3917/_next/image?url=%2Fmedia%2Fdetail.webp&w=256&q=75",
+        "start": 108421.507101,
+        "priority": "Low",
+        "type": "Image",
+        "duration": 4,
+        "bytes": 5955
+      }
+    ]
+  }
+]

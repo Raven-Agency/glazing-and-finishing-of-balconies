@@ -1,0 +1,644 @@
+[
+  {
+    "device": {
+      "label": "Desktop",
+      "width": 1440,
+      "height": 900,
+      "cpu": 1,
+      "bandwidth": 1250000,
+      "latency": 25
+    },
+    "mode": "cold",
+    "lcp": 796,
+    "cls": 0,
+    "longTasks": [],
+    "events": [],
+    "disclosure": 786.1999999880791,
+    "documentBytes": 15567,
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 7762,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 72490,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 49798,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 4465,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 3815,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "transfer": 12525,
+        "body": 12225
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "bytes": 104534
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 4820
+      }
+    ],
+    "waterfall": [
+      {
+        "path": "/media/window.webp",
+        "start": 171,
+        "end": 387,
+        "bytes": 894
+      },
+      {
+        "path": "/media/measure.webp",
+        "start": 171,
+        "end": 387,
+        "bytes": 950
+      },
+      {
+        "path": "/_next/static/chunks/17133t3etio9z.css",
+        "start": 171,
+        "end": 315,
+        "bytes": 15746
+      },
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 172,
+        "end": 376,
+        "bytes": 7762
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 172,
+        "end": 578,
+        "bytes": 72490
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 172,
+        "end": 500,
+        "bytes": 49798
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 172,
+        "end": 423,
+        "bytes": 4465
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 172,
+        "end": 437,
+        "bytes": 3815
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "start": 172,
+        "end": 469,
+        "bytes": 12525
+      },
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "start": 173,
+        "end": 655,
+        "bytes": 104534
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "start": 326,
+        "end": 474,
+        "bytes": 4820
+      },
+      {
+        "path": "/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 336,
+        "end": 625,
+        "bytes": 34060
+      },
+      {
+        "path": "/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 356,
+        "end": 593,
+        "bytes": 16160
+      },
+      {
+        "path": "/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 441,
+        "end": 625,
+        "bytes": 28752
+      },
+      {
+        "path": "/media/cold.webp",
+        "start": 774,
+        "end": 845,
+        "bytes": 17544
+      },
+      {
+        "path": "/media/warm.webp",
+        "start": 774,
+        "end": 860,
+        "bytes": 19766
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Desktop",
+      "width": 1440,
+      "height": 900,
+      "cpu": 1,
+      "bandwidth": 1250000,
+      "latency": 25
+    },
+    "mode": "warm",
+    "lcp": 176,
+    "cls": 0,
+    "longTasks": [],
+    "events": [],
+    "disclosure": 166.70000000298023,
+    "documentBytes": 15567,
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 0,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 0,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 0,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 0,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 0,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "transfer": 0,
+        "body": 12225
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 300
+      }
+    ],
+    "waterfall": [
+      {
+        "path": "/media/window.webp",
+        "start": 56,
+        "end": 56,
+        "bytes": 0
+      },
+      {
+        "path": "/media/measure.webp",
+        "start": 56,
+        "end": 56,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/17133t3etio9z.css",
+        "start": 56,
+        "end": 56,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-facade-v3.webp",
+        "start": 57,
+        "end": 57,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 65,
+        "end": 65,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 66,
+        "end": 66,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 66,
+        "end": 66,
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "start": 66,
+        "end": 109,
+        "bytes": 300
+      },
+      {
+        "path": "/media/cold.webp",
+        "start": 155,
+        "end": 155,
+        "bytes": 0
+      },
+      {
+        "path": "/media/warm.webp",
+        "start": 157,
+        "end": 157,
+        "bytes": 0
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Mobile",
+      "width": 390,
+      "height": 844,
+      "cpu": 4,
+      "bandwidth": 200000,
+      "latency": 100
+    },
+    "mode": "cold",
+    "lcp": 2724,
+    "cls": 0,
+    "longTasks": [
+      293,
+      73
+    ],
+    "events": [
+      104,
+      96,
+      96
+    ],
+    "disclosure": 2726.5,
+    "documentBytes": 15567,
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 7762,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 72490,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 49798,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 4465,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 3815,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "transfer": 12525,
+        "body": 12225
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-mobile.webp",
+        "bytes": 31654
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 4820
+      }
+    ],
+    "waterfall": [
+      {
+        "path": "/media/window.webp",
+        "start": 149,
+        "end": 280,
+        "bytes": 894
+      },
+      {
+        "path": "/media/measure.webp",
+        "start": 152,
+        "end": 281,
+        "bytes": 950
+      },
+      {
+        "path": "/_next/static/chunks/17133t3etio9z.css",
+        "start": 153,
+        "end": 437,
+        "bytes": 15746
+      },
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 154,
+        "end": 705,
+        "bytes": 7762
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 154,
+        "end": 1766,
+        "bytes": 72490
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 155,
+        "end": 1440,
+        "bytes": 49798
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 155,
+        "end": 689,
+        "bytes": 4465
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 156,
+        "end": 657,
+        "bytes": 3815
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "start": 157,
+        "end": 894,
+        "bytes": 12525
+      },
+      {
+        "path": "/media/hero-mobile.webp",
+        "start": 158,
+        "end": 532,
+        "bytes": 31654
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "start": 469,
+        "end": 878,
+        "bytes": 4820
+      },
+      {
+        "path": "/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 507,
+        "end": 1782,
+        "bytes": 34060
+      },
+      {
+        "path": "/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 569,
+        "end": 1518,
+        "bytes": 16160
+      },
+      {
+        "path": "/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 901,
+        "end": 1735,
+        "bytes": 28752
+      },
+      {
+        "path": "/media/cold.webp",
+        "start": 2735,
+        "end": 2936,
+        "bytes": 8898
+      },
+      {
+        "path": "/media/warm.webp",
+        "start": 2736,
+        "end": 2951,
+        "bytes": 9940
+      }
+    ]
+  },
+  {
+    "device": {
+      "label": "Mobile",
+      "width": 390,
+      "height": 844,
+      "cpu": 4,
+      "bandwidth": 200000,
+      "latency": 100
+    },
+    "mode": "warm",
+    "lcp": 920,
+    "cls": 0,
+    "longTasks": [
+      81,
+      54
+    ],
+    "events": [
+      96,
+      96,
+      96
+    ],
+    "disclosure": 907,
+    "documentBytes": 15567,
+    "js": [
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "transfer": 0,
+        "body": 7462
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "transfer": 0,
+        "body": 72190
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "transfer": 0,
+        "body": 49498
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "transfer": 0,
+        "body": 4165
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "transfer": 0,
+        "body": 3515
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "transfer": 0,
+        "body": 12225
+      }
+    ],
+    "hero": [
+      {
+        "path": "/media/hero-mobile.webp",
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "bytes": 300
+      }
+    ],
+    "waterfall": [
+      {
+        "path": "/media/window.webp",
+        "start": 175,
+        "end": 175,
+        "bytes": 0
+      },
+      {
+        "path": "/media/measure.webp",
+        "start": 176,
+        "end": 176,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/17133t3etio9z.css",
+        "start": 178,
+        "end": 178,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/1yao06bulhi7y.js",
+        "start": 179,
+        "end": 179,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+        "start": 181,
+        "end": 181,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/0fo8wlqf_21g8.js",
+        "start": 183,
+        "end": 183,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "start": 185,
+        "end": 185,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "start": 186,
+        "end": 186,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/chunks/0budcs9mis5c7.js",
+        "start": 188,
+        "end": 188,
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-mobile.webp",
+        "start": 189,
+        "end": 189,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-cyrillic-wght-normal.2nup_w1yytguo.woff2",
+        "start": 276,
+        "end": 276,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-latin-ext-wght-normal.1o4rsc9mn3dne.woff2",
+        "start": 279,
+        "end": 279,
+        "bytes": 0
+      },
+      {
+        "path": "/_next/static/media/onest-latin-wght-normal.0zctgtcp9xj58.woff2",
+        "start": 280,
+        "end": 280,
+        "bytes": 0
+      },
+      {
+        "path": "/media/hero-pavement.webp",
+        "start": 283,
+        "end": 413,
+        "bytes": 300
+      },
+      {
+        "path": "/media/cold.webp",
+        "start": 916,
+        "end": 916,
+        "bytes": 0
+      },
+      {
+        "path": "/media/warm.webp",
+        "start": 920,
+        "end": 920,
+        "bytes": 0
+      }
+    ]
+  }
+]

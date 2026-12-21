@@ -1,0 +1,7292 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "dimensions": {
+      "start": 1063,
+      "travel": 2138.390625,
+      "stageHeight": 1080
+    },
+    "down": [
+      [
+        {
+          "y": 1069,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              382,
+              770
+            ],
+            [
+              0,
+              "108px",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1198,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.512,
+              "-52.75px",
+              382,
+              770
+            ],
+            [
+              0.512,
+              "52.75px",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1348,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              382,
+              770
+            ],
+            [
+              1,
+              "none",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1476,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              382,
+              770
+            ],
+            [
+              1,
+              "none",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1647,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.422,
+              "-62.42px",
+              382,
+              770
+            ],
+            [
+              0.422,
+              "62.42px",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1768,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              382,
+              770
+            ],
+            [
+              0,
+              "108px",
+              382,
+              770
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1781,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              443,
+              637
+            ],
+            [
+              0,
+              "0px 52px",
+              495,
+              689
+            ],
+            [
+              0,
+              "100px",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1911,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.748,
+              "-25.2px",
+              443,
+              637
+            ],
+            [
+              0.452,
+              "0px 28.49px",
+              472,
+              665
+            ],
+            [
+              0.172,
+              "82.77px",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2061,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              443,
+              637
+            ],
+            [
+              1,
+              "none",
+              443,
+              637
+            ],
+            [
+              1,
+              "none",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2189,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              443,
+              637
+            ],
+            [
+              1,
+              "none",
+              443,
+              637
+            ],
+            [
+              1,
+              "none",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2360,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.421,
+              "-57.86px",
+              443,
+              637
+            ],
+            [
+              0.42,
+              "0px 30.14px",
+              473,
+              667
+            ],
+            [
+              0.419,
+              "58.08px",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2481,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              443,
+              637
+            ],
+            [
+              0,
+              "0px 52px",
+              495,
+              689
+            ],
+            [
+              0,
+              "100px",
+              443,
+              637
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 2494,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              341,
+              870
+            ],
+            [
+              0,
+              "-68px",
+              437,
+              773
+            ],
+            [
+              0,
+              "68px",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2624,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.515,
+              "15.52px",
+              341,
+              870
+            ],
+            [
+              0.334,
+              "-45.27px",
+              437,
+              773
+            ],
+            [
+              0.334,
+              "45.27px",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2774,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              341,
+              870
+            ],
+            [
+              1,
+              "none",
+              437,
+              773
+            ],
+            [
+              1,
+              "none",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0.69992,
+            0.32765,
+            0.142691
+          ],
+          "parallax": "matrix(1.0466, 0, 0, 1.0466, 0, -2.57597)"
+        },
+        {
+          "y": 2902,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              341,
+              870
+            ],
+            [
+              1,
+              "none",
+              437,
+              773
+            ],
+            [
+              1,
+              "none",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0.000501606,
+            0.0126553,
+            0.0283396
+          ],
+          "parallax": "matrix(1.0611, 0, 0, 1.0611, 0, 0.825309)"
+        },
+        {
+          "y": 3073,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.419,
+              "18.58px",
+              341,
+              870
+            ],
+            [
+              0.419,
+              "-39.54px",
+              437,
+              773
+            ],
+            [
+              0.419,
+              "39.54px",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "matrix(1.0123, 0, 0, 1.0123, 0, 1.30049)"
+        },
+        {
+          "y": 3194,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              341,
+              870
+            ],
+            [
+              0,
+              "-68px",
+              437,
+              773
+            ],
+            [
+              0,
+              "68px",
+              448,
+              763
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dimensions": {
+      "start": 883,
+      "travel": 1782,
+      "stageHeight": 900
+    },
+    "down": [
+      [
+        {
+          "y": 888,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              314,
+              638
+            ],
+            [
+              0,
+              "108px",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 996,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.517,
+              "-52.19px",
+              314,
+              638
+            ],
+            [
+              0.517,
+              "52.19px",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1121,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              314,
+              638
+            ],
+            [
+              1,
+              "none",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1228,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              314,
+              638
+            ],
+            [
+              1,
+              "none",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1370,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.419,
+              "-62.72px",
+              314,
+              638
+            ],
+            [
+              0.419,
+              "62.72px",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1470,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              314,
+              638
+            ],
+            [
+              0,
+              "108px",
+              314,
+              638
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1482,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              355,
+              545
+            ],
+            [
+              0,
+              "0px 52px",
+              407,
+              597
+            ],
+            [
+              0,
+              "100px",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1590,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.751,
+              "-24.9px",
+              355,
+              545
+            ],
+            [
+              0.456,
+              "0px 28.31px",
+              383,
+              573
+            ],
+            [
+              0.175,
+              "82.51px",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1715,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              355,
+              545
+            ],
+            [
+              1,
+              "none",
+              355,
+              545
+            ],
+            [
+              1,
+              "none",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1822,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              355,
+              545
+            ],
+            [
+              1,
+              "none",
+              355,
+              545
+            ],
+            [
+              1,
+              "none",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1964,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.42,
+              "-57.98px",
+              355,
+              545
+            ],
+            [
+              0.419,
+              "0px 30.21px",
+              385,
+              575
+            ],
+            [
+              0.418,
+              "58.23px",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2064,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              355,
+              545
+            ],
+            [
+              0,
+              "0px 52px",
+              407,
+              597
+            ],
+            [
+              0,
+              "100px",
+              355,
+              545
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 2076,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              284,
+              736
+            ],
+            [
+              0,
+              "-68px",
+              349,
+              672
+            ],
+            [
+              0,
+              "68px",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2184,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.517,
+              "15.46px",
+              284,
+              736
+            ],
+            [
+              0.336,
+              "-45.16px",
+              349,
+              672
+            ],
+            [
+              0.336,
+              "45.16px",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2309,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              284,
+              736
+            ],
+            [
+              1,
+              "none",
+              349,
+              672
+            ],
+            [
+              1,
+              "none",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0.703607,
+            0.330057,
+            0.144149
+          ],
+          "parallax": "matrix(1.0466, 0, 0, 1.0466, 0, -2.43434)"
+        },
+        {
+          "y": 2416,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              284,
+              736
+            ],
+            [
+              1,
+              "none",
+              349,
+              672
+            ],
+            [
+              1,
+              "none",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0.000330164,
+            0.0117705,
+            0.0270704
+          ],
+          "parallax": "matrix(1.061, 0, 0, 1.061, 0, 0.803569)"
+        },
+        {
+          "y": 2558,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.419,
+              "18.58px",
+              284,
+              736
+            ],
+            [
+              0.419,
+              "-39.54px",
+              349,
+              672
+            ],
+            [
+              0.419,
+              "39.54px",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "matrix(1.0123, 0, 0, 1.0123, 0, 1.22899)"
+        },
+        {
+          "y": 2658,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              284,
+              736
+            ],
+            [
+              0,
+              "-68px",
+              349,
+              672
+            ],
+            [
+              0,
+              "68px",
+              360,
+              661
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "dimensions": {
+      "start": 751,
+      "travel": 1520.625,
+      "stageHeight": 768
+    },
+    "down": [
+      [
+        {
+          "y": 755,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              227,
+              503
+            ],
+            [
+              0,
+              "108px",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 847,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.512,
+              "-52.75px",
+              227,
+              503
+            ],
+            [
+              0.512,
+              "52.75px",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 954,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              227,
+              503
+            ],
+            [
+              1,
+              "none",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1045,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              227,
+              503
+            ],
+            [
+              1,
+              "none",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1167,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.415,
+              "-63.16px",
+              227,
+              503
+            ],
+            [
+              0.415,
+              "63.16px",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1252,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              227,
+              503
+            ],
+            [
+              0,
+              "108px",
+              227,
+              503
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1262,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              293,
+              475
+            ],
+            [
+              0,
+              "0px 52px",
+              345,
+              527
+            ],
+            [
+              0,
+              "100px",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1354,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.748,
+              "-25.22px",
+              293,
+              475
+            ],
+            [
+              0.452,
+              "0px 28.5px",
+              321,
+              504
+            ],
+            [
+              0.172,
+              "82.79px",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1461,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              293,
+              475
+            ],
+            [
+              1,
+              "none",
+              293,
+              475
+            ],
+            [
+              1,
+              "none",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1552,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              293,
+              475
+            ],
+            [
+              1,
+              "none",
+              293,
+              475
+            ],
+            [
+              1,
+              "none",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1674,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.415,
+              "-58.48px",
+              293,
+              475
+            ],
+            [
+              0.414,
+              "0px 30.49px",
+              323,
+              506
+            ],
+            [
+              0.412,
+              "58.83px",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1759,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              293,
+              475
+            ],
+            [
+              0,
+              "0px 52px",
+              345,
+              527
+            ],
+            [
+              0,
+              "100px",
+              293,
+              475
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1769,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              240,
+              634
+            ],
+            [
+              0,
+              "-68px",
+              283,
+              591
+            ],
+            [
+              0,
+              "68px",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1861,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.515,
+              "15.53px",
+              240,
+              634
+            ],
+            [
+              0.334,
+              "-45.3px",
+              283,
+              591
+            ],
+            [
+              0.334,
+              "45.3px",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1968,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              240,
+              634
+            ],
+            [
+              1,
+              "none",
+              283,
+              591
+            ],
+            [
+              1,
+              "none",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0.707887,
+            0.332858,
+            0.145848
+          ],
+          "parallax": "matrix(1.0467, 0, 0, 1.0467, 0, -2.30929)"
+        },
+        {
+          "y": 2059,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              240,
+              634
+            ],
+            [
+              1,
+              "none",
+              283,
+              591
+            ],
+            [
+              1,
+              "none",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0.000385972,
+            0.0120758,
+            0.0275103
+          ],
+          "parallax": "matrix(1.061, 0, 0, 1.061, 0, 0.73987)"
+        },
+        {
+          "y": 2180,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.422,
+              "18.48px",
+              240,
+              634
+            ],
+            [
+              0.422,
+              "-39.32px",
+              283,
+              591
+            ],
+            [
+              0.422,
+              "39.32px",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "matrix(1.0125, 0, 0, 1.0125, 0, 1.18828)"
+        },
+        {
+          "y": 2266,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              240,
+              634
+            ],
+            [
+              0,
+              "-68px",
+              283,
+              591
+            ],
+            [
+              0,
+              "68px",
+              293,
+              581
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "dimensions": {
+      "start": 703,
+      "travel": 1425.59375,
+      "stageHeight": 720
+    },
+    "down": [
+      [
+        {
+          "y": 707,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              212,
+              471
+            ],
+            [
+              0,
+              "108px",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 793,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.512,
+              "-52.75px",
+              212,
+              471
+            ],
+            [
+              0.512,
+              "52.75px",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 893,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              212,
+              471
+            ],
+            [
+              1,
+              "none",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 979,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              212,
+              471
+            ],
+            [
+              1,
+              "none",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1093,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.415,
+              "-63.16px",
+              212,
+              471
+            ],
+            [
+              0.415,
+              "63.16px",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1173,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              212,
+              471
+            ],
+            [
+              0,
+              "108px",
+              212,
+              471
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1182,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              274,
+              446
+            ],
+            [
+              0,
+              "0px 52px",
+              326,
+              498
+            ],
+            [
+              0,
+              "100px",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1268,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.744,
+              "-25.58px",
+              274,
+              446
+            ],
+            [
+              0.448,
+              "0px 28.71px",
+              302,
+              475
+            ],
+            [
+              0.169,
+              "83.1px",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1368,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              274,
+              446
+            ],
+            [
+              1,
+              "none",
+              274,
+              446
+            ],
+            [
+              1,
+              "none",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1454,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              274,
+              446
+            ],
+            [
+              1,
+              "none",
+              274,
+              446
+            ],
+            [
+              1,
+              "none",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1568,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.418,
+              "-58.18px",
+              274,
+              446
+            ],
+            [
+              0.417,
+              "0px 30.32px",
+              304,
+              477
+            ],
+            [
+              0.415,
+              "58.46px",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1648,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              274,
+              446
+            ],
+            [
+              0,
+              "0px 52px",
+              326,
+              498
+            ],
+            [
+              0,
+              "100px",
+              274,
+              446
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1657,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              224,
+              596
+            ],
+            [
+              0,
+              "-68px",
+              265,
+              555
+            ],
+            [
+              0,
+              "68px",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1744,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.519,
+              "15.38px",
+              224,
+              596
+            ],
+            [
+              0.338,
+              "-44.99px",
+              265,
+              555
+            ],
+            [
+              0.338,
+              "44.99px",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1843,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              224,
+              596
+            ],
+            [
+              1,
+              "none",
+              265,
+              555
+            ],
+            [
+              1,
+              "none",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0.680845,
+            0.315275,
+            0.135235
+          ],
+          "parallax": "matrix(1.0463, 0, 0, 1.0463, 0, -2.18497)"
+        },
+        {
+          "y": 1929,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              224,
+              596
+            ],
+            [
+              1,
+              "none",
+              265,
+              555
+            ],
+            [
+              1,
+              "none",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0.000501606,
+            0.0126553,
+            0.0283396
+          ],
+          "parallax": "matrix(1.0611, 0, 0, 1.0611, 0, 0.693309)"
+        },
+        {
+          "y": 2043,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.419,
+              "18.58px",
+              224,
+              596
+            ],
+            [
+              0.419,
+              "-39.54px",
+              265,
+              555
+            ],
+            [
+              0.419,
+              "39.54px",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "matrix(1.0123, 0, 0, 1.0123, 0, 1.09249)"
+        },
+        {
+          "y": 2123,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              224,
+              596
+            ],
+            [
+              0,
+              "-68px",
+              265,
+              555
+            ],
+            [
+              0,
+              "68px",
+              274,
+              546
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dimensions": {
+      "start": 751,
+      "travel": 1520.625,
+      "stageHeight": 768
+    },
+    "down": [
+      [
+        {
+          "y": 755,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              231,
+              508
+            ],
+            [
+              0,
+              "108px",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 847,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.512,
+              "-52.75px",
+              231,
+              508
+            ],
+            [
+              0.512,
+              "52.75px",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 954,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              231,
+              508
+            ],
+            [
+              1,
+              "none",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1045,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              231,
+              508
+            ],
+            [
+              1,
+              "none",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1167,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.415,
+              "-63.16px",
+              231,
+              508
+            ],
+            [
+              0.415,
+              "63.16px",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1252,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-108px",
+              231,
+              508
+            ],
+            [
+              0,
+              "108px",
+              231,
+              508
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1262,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              299,
+              469
+            ],
+            [
+              0,
+              "0px 52px",
+              351,
+              521
+            ],
+            [
+              0,
+              "100px",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1354,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.748,
+              "-25.22px",
+              299,
+              469
+            ],
+            [
+              0.452,
+              "0px 28.5px",
+              328,
+              497
+            ],
+            [
+              0.172,
+              "82.79px",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1461,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              299,
+              469
+            ],
+            [
+              1,
+              "none",
+              299,
+              469
+            ],
+            [
+              1,
+              "none",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1552,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              299,
+              469
+            ],
+            [
+              1,
+              "none",
+              299,
+              469
+            ],
+            [
+              1,
+              "none",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1674,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.415,
+              "-58.48px",
+              299,
+              469
+            ],
+            [
+              0.414,
+              "0px 30.49px",
+              330,
+              499
+            ],
+            [
+              0.412,
+              "58.83px",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1759,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-100px",
+              299,
+              469
+            ],
+            [
+              0,
+              "0px 52px",
+              351,
+              521
+            ],
+            [
+              0,
+              "100px",
+              299,
+              469
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1769,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              236,
+              623
+            ],
+            [
+              0,
+              "-68px",
+              308,
+              551
+            ],
+            [
+              0,
+              "68px",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1861,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.515,
+              "15.53px",
+              236,
+              623
+            ],
+            [
+              0.334,
+              "-45.3px",
+              308,
+              551
+            ],
+            [
+              0.334,
+              "45.3px",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1968,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              236,
+              623
+            ],
+            [
+              1,
+              "none",
+              308,
+              551
+            ],
+            [
+              1,
+              "none",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0.707887,
+            0.332858,
+            0.145848
+          ],
+          "parallax": "matrix(1.0467, 0, 0, 1.0467, 0, -1.7312)"
+        },
+        {
+          "y": 2059,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              236,
+              623
+            ],
+            [
+              1,
+              "none",
+              308,
+              551
+            ],
+            [
+              1,
+              "none",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0.000385972,
+            0.0120758,
+            0.0275103
+          ],
+          "parallax": "matrix(1.061, 0, 0, 1.061, 0, 0.554658)"
+        },
+        {
+          "y": 2180,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.422,
+              "18.48px",
+              236,
+              623
+            ],
+            [
+              0.422,
+              "-39.32px",
+              308,
+              551
+            ],
+            [
+              0.422,
+              "39.32px",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "matrix(1.0125, 0, 0, 1.0125, 0, 0.890814)"
+        },
+        {
+          "y": 2266,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "32px",
+              236,
+              623
+            ],
+            [
+              0,
+              "-68px",
+              308,
+              551
+            ],
+            [
+              0,
+              "68px",
+              308,
+              551
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dimensions": {
+      "start": 1007,
+      "travel": 2027.515625,
+      "stageHeight": 1024
+    },
+    "down": [
+      [
+        {
+          "y": 1012,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              345,
+              651
+            ],
+            [
+              0,
+              "31.32px",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1135,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.512,
+              "-15.3px",
+              345,
+              651
+            ],
+            [
+              0.512,
+              "15.3px",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1277,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              345,
+              651
+            ],
+            [
+              1,
+              "none",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1399,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              345,
+              651
+            ],
+            [
+              1,
+              "none",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1561,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.42,
+              "-18.17px",
+              345,
+              651
+            ],
+            [
+              0.42,
+              "18.17px",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1675,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              345,
+              651
+            ],
+            [
+              0,
+              "31.32px",
+              345,
+              651
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1688,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              437,
+              587
+            ],
+            [
+              0,
+              "0px 22px",
+              459,
+              609
+            ],
+            [
+              0,
+              "29px",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1811,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.748,
+              "-7.31px",
+              437,
+              587
+            ],
+            [
+              0.452,
+              "0px 12.06px",
+              449,
+              599
+            ],
+            [
+              0.172,
+              "24.01px",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1953,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              437,
+              587
+            ],
+            [
+              1,
+              "none",
+              437,
+              587
+            ],
+            [
+              1,
+              "none",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2075,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              437,
+              587
+            ],
+            [
+              1,
+              "none",
+              437,
+              587
+            ],
+            [
+              1,
+              "none",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2237,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.42,
+              "-16.83px",
+              437,
+              587
+            ],
+            [
+              0.419,
+              "0px 12.79px",
+              449,
+              600
+            ],
+            [
+              0.417,
+              "16.9px",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2351,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              437,
+              587
+            ],
+            [
+              0,
+              "0px 22px",
+              459,
+              609
+            ],
+            [
+              0,
+              "29px",
+              437,
+              587
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 2364,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              358,
+              747
+            ],
+            [
+              0,
+              "-19.72px",
+              447,
+              658
+            ],
+            [
+              0,
+              "19.72px",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2487,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.515,
+              "4.51px",
+              358,
+              747
+            ],
+            [
+              0.334,
+              "-13.14px",
+              447,
+              658
+            ],
+            [
+              0.334,
+              "13.14px",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2629,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              358,
+              747
+            ],
+            [
+              1,
+              "none",
+              447,
+              658
+            ],
+            [
+              1,
+              "none",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0.69417,
+            0.323906,
+            0.140429
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2751,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              358,
+              747
+            ],
+            [
+              1,
+              "none",
+              447,
+              658
+            ],
+            [
+              1,
+              "none",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0.000389958,
+            0.0120969,
+            0.0275406
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2913,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.418,
+              "5.4px",
+              358,
+              747
+            ],
+            [
+              0.417,
+              "-11.5px",
+              447,
+              658
+            ],
+            [
+              0.417,
+              "11.5px",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 3027,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              358,
+              747
+            ],
+            [
+              0,
+              "-19.72px",
+              447,
+              658
+            ],
+            [
+              0,
+              "19.72px",
+              456,
+              650
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "dimensions": {
+      "start": 915,
+      "travel": 1845.359375,
+      "stageHeight": 932
+    },
+    "down": [
+      [
+        {
+          "y": 920,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              331,
+              502
+            ],
+            [
+              0,
+              "31.32px",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1032,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.517,
+              "-15.14px",
+              331,
+              502
+            ],
+            [
+              0.517,
+              "15.14px",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1161,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              331,
+              502
+            ],
+            [
+              1,
+              "none",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1272,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              331,
+              502
+            ],
+            [
+              1,
+              "none",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1419,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.422,
+              "-18.11px",
+              331,
+              502
+            ],
+            [
+              0.422,
+              "18.11px",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1523,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              331,
+              502
+            ],
+            [
+              0,
+              "31.32px",
+              331,
+              502
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1535,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              269,
+              371
+            ],
+            [
+              0,
+              "0px 22px",
+              437,
+              539
+            ],
+            [
+              0,
+              "29px",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1647,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.75,
+              "-7.25px",
+              269,
+              371
+            ],
+            [
+              0.454,
+              "0px 12.01px",
+              427,
+              529
+            ],
+            [
+              0.174,
+              "23.96px",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1776,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              269,
+              371
+            ],
+            [
+              1,
+              "none",
+              415,
+              517
+            ],
+            [
+              1,
+              "none",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1887,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              269,
+              371
+            ],
+            [
+              1,
+              "none",
+              415,
+              517
+            ],
+            [
+              1,
+              "none",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2035,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.416,
+              "-16.94px",
+              269,
+              371
+            ],
+            [
+              0.414,
+              "0px 12.88px",
+              428,
+              530
+            ],
+            [
+              0.413,
+              "17.03px",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2138,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              269,
+              371
+            ],
+            [
+              0,
+              "0px 22px",
+              437,
+              539
+            ],
+            [
+              0,
+              "29px",
+              561,
+              663
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 2150,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              246,
+              556
+            ],
+            [
+              0,
+              "-19.72px",
+              568,
+              755
+            ],
+            [
+              0,
+              "19.72px",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2262,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.514,
+              "4.51px",
+              246,
+              556
+            ],
+            [
+              0.333,
+              "-13.15px",
+              568,
+              755
+            ],
+            [
+              0.333,
+              "13.15px",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2391,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              246,
+              556
+            ],
+            [
+              1,
+              "none",
+              568,
+              755
+            ],
+            [
+              1,
+              "none",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0.688065,
+            0.319943,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2502,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              246,
+              556
+            ],
+            [
+              1,
+              "none",
+              568,
+              755
+            ],
+            [
+              1,
+              "none",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0.000499867,
+            0.012647,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2650,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.416,
+              "5.42px",
+              246,
+              556
+            ],
+            [
+              0.415,
+              "-11.54px",
+              568,
+              755
+            ],
+            [
+              0.415,
+              "11.54px",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2754,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              246,
+              556
+            ],
+            [
+              0,
+              "-19.72px",
+              568,
+              755
+            ],
+            [
+              0,
+              "19.72px",
+              568,
+              755
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dimensions": {
+      "start": 827,
+      "travel": 1671.109375,
+      "stageHeight": 844
+    },
+    "down": [
+      [
+        {
+          "y": 831,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              293,
+              448
+            ],
+            [
+              0,
+              "31.32px",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 933,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.517,
+              "-15.12px",
+              293,
+              448
+            ],
+            [
+              0.517,
+              "15.12px",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1050,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              293,
+              448
+            ],
+            [
+              1,
+              "none",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1150,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              293,
+              448
+            ],
+            [
+              1,
+              "none",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1284,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.417,
+              "-18.27px",
+              293,
+              448
+            ],
+            [
+              0.417,
+              "18.27px",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1378,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              293,
+              448
+            ],
+            [
+              0,
+              "31.32px",
+              293,
+              448
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1388,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              227,
+              329
+            ],
+            [
+              0,
+              "0px 22px",
+              393,
+              495
+            ],
+            [
+              0,
+              "29px",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1490,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.751,
+              "-7.22px",
+              227,
+              329
+            ],
+            [
+              0.456,
+              "0px 11.98px",
+              383,
+              485
+            ],
+            [
+              0.175,
+              "23.93px",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1607,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              227,
+              329
+            ],
+            [
+              1,
+              "none",
+              371,
+              473
+            ],
+            [
+              1,
+              "none",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1707,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              227,
+              329
+            ],
+            [
+              1,
+              "none",
+              371,
+              473
+            ],
+            [
+              1,
+              "none",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1841,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.418,
+              "-16.88px",
+              227,
+              329
+            ],
+            [
+              0.417,
+              "0px 12.83px",
+              384,
+              486
+            ],
+            [
+              0.415,
+              "16.96px",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1935,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              227,
+              329
+            ],
+            [
+              0,
+              "0px 22px",
+              393,
+              495
+            ],
+            [
+              0,
+              "29px",
+              515,
+              617
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1946,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              235,
+              520
+            ],
+            [
+              0,
+              "-19.72px",
+              532,
+              708
+            ],
+            [
+              0,
+              "19.72px",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2047,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.516,
+              "4.49px",
+              235,
+              520
+            ],
+            [
+              0.335,
+              "-13.11px",
+              532,
+              708
+            ],
+            [
+              0.335,
+              "13.11px",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2164,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              235,
+              520
+            ],
+            [
+              1,
+              "none",
+              532,
+              708
+            ],
+            [
+              1,
+              "none",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0.697174,
+            0.32586,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2264,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              235,
+              520
+            ],
+            [
+              1,
+              "none",
+              532,
+              708
+            ],
+            [
+              1,
+              "none",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0.00056132,
+            0.012933,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2398,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.417,
+              "5.41px",
+              235,
+              520
+            ],
+            [
+              0.416,
+              "-11.51px",
+              532,
+              708
+            ],
+            [
+              0.416,
+              "11.51px",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2492,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              235,
+              520
+            ],
+            [
+              0,
+              "-19.72px",
+              532,
+              708
+            ],
+            [
+              0,
+              "19.72px",
+              532,
+              708
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  },
+  {
+    "width": 360,
+    "height": 740,
+    "dimensions": {
+      "start": 723,
+      "travel": 1465.1875,
+      "stageHeight": 740
+    },
+    "down": [
+      [
+        {
+          "y": 727,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              235,
+              377
+            ],
+            [
+              0,
+              "31.32px",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 816,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.518,
+              "-15.1px",
+              235,
+              377
+            ],
+            [
+              0.518,
+              "15.1px",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 918,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              235,
+              377
+            ],
+            [
+              1,
+              "none",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1006,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              235,
+              377
+            ],
+            [
+              1,
+              "none",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1123,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.423,
+              "-18.06px",
+              235,
+              377
+            ],
+            [
+              0.423,
+              "18.06px",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1206,
+          "active": 0,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-31.32px",
+              235,
+              377
+            ],
+            [
+              0,
+              "31.32px",
+              235,
+              377
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1215,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              180,
+              282
+            ],
+            [
+              0,
+              "0px 22px",
+              341,
+              443
+            ],
+            [
+              0,
+              "29px",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1304,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.748,
+              "-7.32px",
+              180,
+              282
+            ],
+            [
+              0.452,
+              "0px 12.06px",
+              331,
+              433
+            ],
+            [
+              0.172,
+              "24.01px",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1407,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              180,
+              282
+            ],
+            [
+              1,
+              "none",
+              319,
+              421
+            ],
+            [
+              1,
+              "none",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1495,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              180,
+              282
+            ],
+            [
+              1,
+              "none",
+              319,
+              421
+            ],
+            [
+              1,
+              "none",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1612,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0.418,
+              "-16.87px",
+              180,
+              282
+            ],
+            [
+              0.417,
+              "0px 12.82px",
+              332,
+              434
+            ],
+            [
+              0.416,
+              "16.95px",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1694,
+          "active": 1,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ],
+            [
+              "hidden",
+              true
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "-29px",
+              180,
+              282
+            ],
+            [
+              0,
+              "0px 22px",
+              341,
+              443
+            ],
+            [
+              0,
+              "29px",
+              458,
+              560
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ],
+      [
+        {
+          "y": 1704,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              203,
+              459
+            ],
+            [
+              0,
+              "-19.72px",
+              471,
+              634
+            ],
+            [
+              0,
+              "19.72px",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1793,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.52,
+              "4.45px",
+              203,
+              459
+            ],
+            [
+              0.339,
+              "-13.03px",
+              471,
+              634
+            ],
+            [
+              0.339,
+              "13.03px",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1895,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              203,
+              459
+            ],
+            [
+              1,
+              "none",
+              471,
+              634
+            ],
+            [
+              1,
+              "none",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0.690243,
+            0.321355,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 1983,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              1,
+              "none",
+              203,
+              459
+            ],
+            [
+              1,
+              "none",
+              471,
+              634
+            ],
+            [
+              1,
+              "none",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0.000525403,
+            0.0127675,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2100,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0.421,
+              "5.37px",
+              203,
+              459
+            ],
+            [
+              0.421,
+              "-11.42px",
+              471,
+              634
+            ],
+            [
+              0.421,
+              "11.42px",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        },
+        {
+          "y": 2183,
+          "active": 2,
+          "top": 0,
+          "overflow": 0,
+          "panels": [
+            [
+              "hidden",
+              true
+            ],
+            [
+              "hidden",
+              true
+            ],
+            [
+              "visible",
+              false
+            ]
+          ],
+          "items": [
+            [
+              0,
+              "9.28px",
+              203,
+              459
+            ],
+            [
+              0,
+              "-19.72px",
+              471,
+              634
+            ],
+            [
+              0,
+              "19.72px",
+              471,
+              634
+            ]
+          ],
+          "lights": [
+            0,
+            0,
+            0
+          ],
+          "parallax": "none"
+        }
+      ]
+    ],
+    "pricesMovement": 100
+  }
+]
