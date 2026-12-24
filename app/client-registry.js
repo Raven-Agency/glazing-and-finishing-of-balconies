@@ -1,3 +1,5 @@
+import p774 from '../clients/774-okna-nova/profile.json';
+import p754 from '../clients/754-tsentr-remonta-okon/profile.json';
 import p738 from '../clients/738-plastika-okon/profile.json';
 import p760 from '../clients/760-obshivka-balkonov-kazan/profile.json';
 import p769 from '../clients/769-balkony-okna-na-veka/profile.json';
@@ -45,6 +47,8 @@ import p717 from '../clients/717-smartstroy/profile.json';
 import p715 from '../clients/715-max-okna/profile.json';
 import p714 from '../clients/714-rostatmaster/profile.json';
 export const profiles = new Map([
+  ['774-okna-nova', p774],
+  ['754-tsentr-remonta-okon', p754],
   ['738-plastika-okon', p738],
   ['760-obshivka-balkonov-kazan', p760],
   ['769-balkony-okna-na-veka', p769],

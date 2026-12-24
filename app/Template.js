@@ -1,5 +1,5 @@
 import Image, { getImageProps } from 'next/image';
-import { Estimate, Menu } from './interface';
+import { Estimate, Menu, MoreWorks } from './interface';
 import { Icon } from './pictogram';
 import { demoReviews, packages, prices, steps } from './content';
 import { contacts } from './contacts';
@@ -45,22 +45,22 @@ const scenes = {
   storage: { title: 'Система хранения', text: 'Встроенные шкафы вдоль стены', alt: 'Узкая лоджия со встроенными шкафами и остеклением' },
 };
 
-function GalleryImage({ kind, main = false }) {
-  const { title, text, alt } = scenes[kind];
+function GalleryImage({ kind, main = false, sample, opticalTracks }) {
+  const { title, text, alt } = sample || scenes[kind];
 
   return <figure className={'gallery-item ' + (main ? 'gallery-main' : '')} data-object-id={'gallery-' + kind}>
-    <div className="gallery-photo" data-poster="pending" data-preview={kind}>
-      <SceneImage kind={kind} alt={alt} sizes={main ? '(max-width: 720px) 94vw, 45vw' : '(max-width: 720px) 44vw, 19vw'} />
-      {main && <GalleryLight />}
-      {main && <div className="image-labels"><span>Тёплое остекление</span><span>Встроенный стол</span></div>}
+    <div className="gallery-photo" data-poster="pending" data-preview={kind} style={sample ? {'--scene-poster': `url("${sample.poster}")`} : undefined}>
+      <SceneImage kind={kind} asset={sample?.src} alt={alt} sizes={main ? '(max-width: 720px) 94vw, 45vw' : '(max-width: 720px) 44vw, 19vw'} />
+      {main && <GalleryLight paths={opticalTracks} />}
+      {main && <div className="image-labels"><span>{sample?"Остекление":"Тёплое остекление"}</span><span>{sample?"Рабочее место":"Встроенный стол"}</span></div>}
     </div>
-    <figcaption><strong>{title}</strong><span>{text}</span></figcaption>
+    <figcaption><strong>{title}</strong><span>{text}</span>{sample&&<small>{sample.budget}</small>}</figcaption>
   </figure>;
 }
 
-function SceneImage({ kind, alt, sizes }) {
+function SceneImage({ kind, asset, alt, sizes }) {
   const { src, srcSet, ...props } = getImageProps({
-    src: '/media/' + kind + '.webp', alt, fill: true, sizes, fetchPriority: 'low',
+    src: asset || '/media/' + kind + '.webp', alt, fill: true, sizes, fetchPriority: 'low',
   }).props;
   return <>
     <img {...props} className="staged-image"
@@ -92,13 +92,13 @@ function modelFor(profile) {
     ...base.map(name=>[name,true]),
     ...[cold,warm].filter(([name])=>!direct(name)),
   ];
-  const samplePackages = full
+  const samplePackages = profile.verifiedPackages || (full
     ? packages
     : repair
       ? [['Осмотр окон','Опишите проблему с существующей рамой.'],['Замена остекления','Укажите размеры и состояние проёма.'],['Комплектация окна','Уточните профиль и желаемые створки.']]
-      : [['Базовое остекление','Выбор рамы и размеров остекления.'],['Профиль и стеклопакет','Обсудите материал профиля и состав стеклопакета.'],['Остекление с монтажом','Разделите стоимость конструкций и установки.']];
+      : [['Базовое остекление','Выбор рамы и размеров остекления.'],['Профиль и стеклопакет','Обсудите материал профиля и состав стеклопакета.'],['Остекление с монтажом','Разделите стоимость конструкций и установки.']]);
   for(const [name] of samplePackages) if(!serviceLabels.some(s=>s[0]===name)) serviceLabels.push(example(name));
-  const samplePrices = prices;
+  const samplePrices = profile.priceRows || prices;
   return {full,repair,serviceCards,serviceLabels,samplePackages,samplePrices,cold,warm};
 }
 function View({profile=null}) {
@@ -107,6 +107,8 @@ function View({profile=null}) {
   const select=(name)=>sign([name,profile?.services.includes(name)]);
   const activePrices=m?m.samplePrices:prices;
   const activePackages=m?m.samplePackages:packages;
+  const posted=!!profile?.priceRows;
+  const workSamples=profile?.workSamples;
   return <>
     <OpeningScreen><Brand labelled profile={profile}/></OpeningScreen>
     <MotionController />
@@ -156,7 +158,7 @@ function View({profile=null}) {
 
         <section className="section story-services" aria-label="Виды работ" data-story-scene>
           <div className="service-line">
-            {m ? m.serviceCards.map(([name,verified],i)=><div key={name} id={i===1?'insulation':i===2?'finish':undefined}><h3>{name}{!verified&&" · пример"}</h3><p>{i===0?profile.summary:verified?"Укажите необходимые размеры и условия для этой работы.":"Вариант для обсуждения; наличие уточняется."}</p></div>) : <>
+            {m ? m.serviceCards.map(([name,verified],i)=><div key={name} id={i===1?'insulation':i===2?'finish':undefined}><h3>{name}{!verified&&" · пример"}</h3><p>{profile.serviceDescriptions?.[name] || (i===0?profile.summary:verified?"Укажите необходимые размеры и условия для этой работы.":"Вариант для обсуждения; наличие уточняется.")}</p></div>) : <>
             <div><h3>Оконные конструкции</h3><p>Пластиковые и алюминиевые окна, панорамное остекление, демонтаж старых рам.</p></div>
             <div id="insulation"><h3>Утепление</h3><p>Стены, пол и потолок. Состав работ подбираем по состоянию балкона и его назначению.</p></div>
             <div id="finish"><h3>Отделка</h3><p>Внутренняя и наружная отделка, напольное покрытие, освещение и встроенные шкафы.</p></div></>}
@@ -167,9 +169,9 @@ function View({profile=null}) {
         <section id="works" className="section works" data-section-id="works" data-story-scene>
           <div className="section-sign"><Brand profile={profile}/></div>
           <h2 className="balanced">Балкон <em>как часть квартиры</em></h2>
-          <p className="section-intro">{profile?"Три иллюстрации возможного использования лоджии, не портфолио компании.":"Три варианта обустройства лоджии."}</p>
-          <div className="gallery"><GalleryImage kind="rest" /><GalleryImage kind="work" main /><GalleryImage kind="storage" /></div>
-          <a className="button dark-button" href="#estimate" data-intent="Получить консультацию">Обсудить похожий балкон <Icon /></a>
+          <p className="section-intro">{workSamples?"Проекты, опубликованные компанией на её сайте. Адрес каждого объекта не указан.":profile?"Три иллюстрации возможного использования лоджии, не портфолио компании.":"Три варианта обустройства лоджии."}</p>
+          <div className="gallery"><GalleryImage kind="rest" sample={workSamples?.[0]} /><GalleryImage kind="work" main sample={workSamples?.[1]} opticalTracks={profile?.opticalTracks} /><GalleryImage kind="storage" sample={workSamples?.[2]} /></div>
+          {workSamples ? <div className="work-actions"><a className="button dark-button" href="#estimate" data-intent="Получить консультацию">Обсудить похожий балкон <Icon /></a><MoreWorks records={workSamples.slice(3)} site={profile.site}/></div> : <a className="button dark-button" href="#estimate" data-intent="Получить консультацию">Обсудить похожий балкон <Icon /></a>}
         </section>
         </div>
         </div>
@@ -178,9 +180,9 @@ function View({profile=null}) {
           <div><h2>Комплектации<br />и <em>цены</em></h2><p>Смета зависит от размеров, профиля, количества открывающихся створок, состояния конструкций и выбранной отделки.</p></div>
           <div>
             <div className="packages">{activePackages.map(([name, description]) => <a key={name} href="#estimate" data-service={profile?select(name):name} data-intent="Рассчитать стоимость"><span><strong>{profile?select(name):name}</strong><small>{description}</small></span><Icon /></a>)}</div>
-            <p className="list-heading">{profile?"Примерные суммы · демонстрация":"Ориентиры по работам"}</p>
-            <PriceList rows={activePrices} demo={!!profile}/>
-            <p className="muted">{profile?"Все суммы — иллюстративные ориентиры, не прайс компании. Отмеченные комплектации — примеры.":"Окончательная стоимость определяется после замера и согласования комплектации."}</p>
+            <p className="list-heading">{posted?"Опубликованные стартовые цены":profile?"Примерные суммы · демонстрация":"Ориентиры по работам"}</p>
+            <PriceList rows={activePrices} demo={!!profile && !posted}/>
+            <p className="muted">{profile?.priceNote || (profile?"Все суммы — иллюстративные ориентиры, не прайс компании. Отмеченные комплектации — примеры.":"Окончательная стоимость определяется после замера и согласования комплектации.")}</p>
           </div>
         </section>
 
@@ -192,7 +194,7 @@ function View({profile=null}) {
               <div className="material-bg" data-layer-id="material-background" />
               <div className="material-object" data-object-id="window-profile" data-poster="pending" data-preview="profile"><SceneImage kind="profile" alt="Разрез оконного профиля и стеклопакета на образце пола" sizes="(max-width: 720px) 84vw, 42vw" /><ProfileLight /></div>
             </div>
-            <div className="material-copy"><div className="material-detail" data-object-id="window-detail" data-poster="pending" data-preview="detail"><SceneImage kind="detail" alt="Примыкание оконного профиля к образцу напольной отделки" sizes="160px" /></div><h3>Подбираем профиль под задачу</h3>{profile?<><p>{profile.summary}</p><p>На иллюстрации — образец оконного профиля. Уточните у компании материал, размеры, совместимость и условия гарантии.</p></>:<><p>Смотрим на состояние основания, размеры проёмов и назначение лоджии. Створки, покрытие пола и отделку согласуем до монтажа.</p><p>Остекление, утепление и отделку можно заказать у одного подрядчика. Условия гарантии уточняются по выбранным конструкциям и составу работ.</p></>}<a className="button dark-button" href="#estimate" data-intent="Получить консультацию">Уточнить материалы и гарантию <Icon /></a></div>
+            <div className="material-copy"><div className="material-detail" data-object-id="window-detail" data-poster="pending" data-preview="detail"><SceneImage kind="detail" alt="Примыкание оконного профиля к образцу напольной отделки" sizes="160px" /></div><h3>Подбираем профиль под задачу</h3>{profile?<><p>{profile.summary}</p><p>{profile.materialsText || "На иллюстрации — образец оконного профиля. Уточните у компании материал, размеры, совместимость и условия гарантии."}{profile.materialsText&&" Разрез на иллюстрации — демонстрационный образец, не конкретный продукт компании."}</p></>:<><p>Смотрим на состояние основания, размеры проёмов и назначение лоджии. Створки, покрытие пола и отделку согласуем до монтажа.</p><p>Остекление, утепление и отделку можно заказать у одного подрядчика. Условия гарантии уточняются по выбранным конструкциям и составу работ.</p></>}<a className="button dark-button" href="#estimate" data-intent="Получить консультацию">Уточнить материалы и гарантию <Icon /></a></div>
           </div>
         </section>
 
@@ -208,7 +210,7 @@ function View({profile=null}) {
             <h2>{profile?.scope==="repair"?"Подготовить запрос на ремонт окна":profile?.scope==="windows"?"Рассчитать стоимость остекления":"Рассчитать стоимость балкона"}</h2>
             <div className="estimate-grid">
               <Estimate profile={profile} options={m?['Пока не определился',...new Set(m.serviceLabels.map(sign))]:undefined} />
-              <aside><h3>Ориентиры по стоимости</h3><PriceList rows={activePrices} demo={!!profile}/><p>{profile?"Суммы приведены для демонстрации, это не прайс компании. Выберите работы и подготовьте текст запроса.":"Укажите известные размеры и работы. Точная смета зависит от замера и комплектации."}</p></aside>
+              <aside><h3>Ориентиры по стоимости</h3><PriceList rows={activePrices} demo={!!profile && !posted}/><p>{profile?.priceNote || (profile?"Суммы приведены для демонстрации, это не прайс компании. Выберите работы и подготовьте текст запроса.":"Укажите известные размеры и работы. Точная смета зависит от замера и комплектации.")}</p></aside>
             </div>
           </div>
         </section>
@@ -221,7 +223,7 @@ function View({profile=null}) {
         <footer id="contacts" className="section footer" data-section-id="contacts">
           <div className="footer-content">
             <div><Brand labelled profile={profile}/><h2>Контакты</h2>{profile&&<p>{profile.location}</p>}<a className="button dark-button" href="#estimate" data-intent="Записаться на замер">Запросить замер <Icon /></a></div>
-            {profile?<div><h3>Связь</h3><p>Демонстрационные каналы, без отправки.</p><ul>{["Telegram","WhatsApp","MAX"].map(name=><li key={name}>{name} · пример</li>)}{profile.site&&<li><a href={profile.site} target="_blank" rel="noopener noreferrer">Публичная страница <Icon /></a></li>}</ul></div>:<div><h3>Мессенджеры</h3>{contacts.demo && <p>Демонстрационные контакты</p>}<ul>{contacts.links.map(({ name, href }) => <li key={name}><a href={href} target="_blank" rel="noopener noreferrer">{name} <Icon /></a></li>)}</ul></div>}
+            {profile?<div><h3>Связь</h3>{profile.channels?<><p>{profile.contactNote}</p><ul>{profile.channels.map(({name,href})=><li key={name}><a href={href} target={href.startsWith("https:")?"_blank":undefined} rel="noopener noreferrer">{href.startsWith("tel:")?profile.phone:name} <Icon /></a></li>)}</ul></>:<><p>Демонстрационные каналы, без отправки.</p><ul>{["Telegram","WhatsApp","MAX"].map(name=><li key={name}>{name} · пример</li>)}{profile.site&&<li><a href={profile.site} target="_blank" rel="noopener noreferrer">Публичная страница <Icon /></a></li>}</ul></>}</div>:<div><h3>Мессенджеры</h3>{contacts.demo && <p>Демонстрационные контакты</p>}<ul>{contacts.links.map(({ name, href }) => <li key={name}><a href={href} target="_blank" rel="noopener noreferrer">{name} <Icon /></a></li>)}</ul></div>}
             <div><h3>На сайте</h3><ul><li><a href="#services">Услуги</a></li><li><a href="#works">Портфолио</a></li><li><a href="#prices">Цены</a></li></ul></div>
           </div>
           <div className="footer-rail"><span>{profile?profile.name+" · демонстрационная страница":"Остекление и отделка балконов"}</span><a href="#top">В начало <Icon /></a></div>

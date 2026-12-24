@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { contacts } from './contacts';
 import { prices, packages } from './content';
 import { Icon } from './pictogram';
@@ -52,6 +53,23 @@ export function Menu() {
       <nav aria-label="Разделы сайта" data-menu-navigation>
         {sections.map(([id, title]) => <a key={id} href={'#' + id} onClick={() => panel.current.close()}>{title}<Icon /></a>)}
       </nav>
+    </dialog>
+  </>;
+}
+
+export function MoreWorks({ records, site }) {
+  const panel=useRef(null), trigger=useRef(null);
+  return <>
+    <button className="button dark-button" ref={trigger} type="button" aria-haspopup="dialog" onClick={()=>panel.current.showModal()}>Ещё {records.length} работы <Icon /></button>
+    <dialog className="portfolio-dialog" ref={panel} aria-labelledby="portfolio-title" onClose={()=>trigger.current.focus({preventScroll:true})}>
+      <button type="button" className="close" aria-label="Закрыть проекты" onClick={()=>panel.current.close()}><Icon family="close"/></button>
+      <h2 id="portfolio-title">Другие варианты из портфолио</h2>
+      <p>Проекты с официального сайта компании; адреса объектов и актуальность смет не указаны.</p>
+      <div className="portfolio-grid">{records.map(record=><figure key={record.id} className="portfolio-card">
+        <Image src={record.src} width={480} height={480} alt={record.alt} sizes="(max-width:680px) 85vw, 260px" />
+        <figcaption><strong>{record.title}</strong><span>{record.text}</span><small>{record.budget}</small></figcaption>
+      </figure>)}</div>
+      <a className="inline-action" href={site} target="_blank" rel="noopener noreferrer">Источник: официальный сайт <Icon/></a>
     </dialog>
   </>;
 }
@@ -129,7 +147,7 @@ export function Estimate({profile=null,options:scopedOptions}={}) {
       <textarea ref={summaryField} readOnly aria-label="Текст заявки" rows="6" value={summary} />
       <button className="button filled" type="button" onClick={copy}>Скопировать заявку <Icon family="copy" /></button>
       <p className="status" role="status">{status}</p>
-      {profile?<><p className="demo-note">Демонстрация: ничего не отправлено. Скопируйте текст и используйте проверенный канал компании самостоятельно.</p><div className="channels">{["Telegram","WhatsApp","MAX"].map(name=><span key={name}>{name} · пример</span>)}</div></>:<>{contacts.demo && <p className="demo-note">Демонстрационные переходы. Контакты компании уточняются.</p>}
+      {profile?<><p className="demo-note">Демонстрация: ничего не отправлено. Скопируйте текст и используйте проверенный канал компании самостоятельно.</p><div className="channels">{profile.channels?profile.channels.map(({name,href})=><a key={name} href={href} target={href.startsWith("https:")?"_blank":undefined} rel="noopener noreferrer">{name} <Icon /></a>):["Telegram","WhatsApp","MAX"].map(name=><span key={name}>{name} · пример</span>)}</div></>:<>{contacts.demo && <p className="demo-note">Демонстрационные переходы. Контакты компании уточняются.</p>}
       <div className="channels">{contacts.links.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer">{name} <Icon /></a>)}</div></>}
     </dialog>
   </>;

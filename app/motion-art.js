@@ -1,9 +1,9 @@
-export function GalleryLight() {
+export function GalleryLight({paths}={}) {
   return <svg className="motion-light" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path data-motion-track="glass" pathLength="100" d="M644 101 L644 453 Q646 484 668 499 L871 554" />
-    <path className="secondary-light" data-motion-track="glass-inner" pathLength="100" d="M784 89 L784 497 Q786 515 808 521 L888 545" />
-    <path className="secondary-light" data-motion-track="glass-outer" pathLength="100" d="M953 124 L953 526 Q955 554 978 563" />
-    <path className="warm-light" data-motion-track="desk" pathLength="100" d="M459 520 Q492 520 520 547 L771 731 Q819 770 895 776 L1000 776" />
+    <path data-motion-track="glass" pathLength="100" d={paths?.[0] || "M644 101 L644 453 Q646 484 668 499 L871 554"} />
+    <path className="secondary-light" data-motion-track="glass-inner" pathLength="100" d={paths?.[1] || "M784 89 L784 497 Q786 515 808 521 L888 545"} />
+    <path className="secondary-light" data-motion-track="glass-outer" pathLength="100" d={paths?.[2] || "M953 124 L953 526 Q955 554 978 563"} />
+    <path className="warm-light" data-motion-track="desk" pathLength="100" d={paths?.[3] || "M459 520 Q492 520 520 547 L771 731 Q819 770 895 776 L1000 776"} />
   </svg>;
 }
 
