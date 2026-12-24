@@ -1,0 +1,38 @@
+{
+  "key": "733-kak-svoim-gafuri",
+  "name": "Как своим",
+  "location": "Казань, ул. Мазита Гафури, 50к6, офис 211",
+  "summary": "Согласуйте демонтаж, остекление и утепление для обустройства лоджии.",
+  "services": [
+    "Остекление балконов",
+    "Демонтаж старых рам",
+    "Утепление",
+    "Ремонт балкона"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/720.png",
+  "theme": {
+    "--client-ink": "#1d1c18",
+    "--client-carbon": "#201d10",
+    "--client-cream": "#f1d47a",
+    "--client-outline": "#6b6247",
+    "--client-white": "#fdfeff",
+    "--client-light": "#edece6",
+    "--client-far": "#cfcfc2",
+    "--client-near": "#f8f5f3",
+    "--client-word": "#484124",
+    "--client-muted": "#847e56",
+    "--client-sticky": "#dad8ce",
+    "--client-panel": "#edece8",
+    "--client-button": "#403825",
+    "--client-dialog": "#f5f5f3",
+    "--logo-back": "#fafbfc"
+  }
+}

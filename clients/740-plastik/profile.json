@@ -1,0 +1,38 @@
+{
+  "key": "740-plastik",
+  "name": "ПластиК",
+  "location": "Казань, ул. Журналистов, 62к9а",
+  "summary": "Сравните оконные конструкции из ПВХ и алюминия для лоджии.",
+  "services": [
+    "Пластиковые окна",
+    "Алюминиевые окна",
+    "Остекление балконов",
+    "Изготовление окон"
+  ],
+  "heading": [
+    "Остекление",
+    "балконов",
+    "и лоджий"
+  ],
+  "scope": "windows",
+  "site": "https://oknaplastik.com/o-kompanii/",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/740.png",
+  "theme": {
+    "--client-ink": "#141a1b",
+    "--client-carbon": "#101914",
+    "--client-cream": "#a0c28f",
+    "--client-outline": "#455a51",
+    "--client-white": "#fdfeff",
+    "--client-light": "#dde9ea",
+    "--client-far": "#b1c8ca",
+    "--client-near": "#eff3f6",
+    "--client-word": "#1a3730",
+    "--client-muted": "#477166",
+    "--client-sticky": "#c3d3d4",
+    "--client-panel": "#e1eaeb",
+    "--client-button": "#21322d",
+    "--client-dialog": "#eff3f4",
+    "--logo-back": "#fafbfc"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": "731-vestimo",
+  "name": "Vestimo",
+  "location": "Казань",
+  "summary": "Определите, какие этапы нужны: остекление, утепление и последующая отделка.",
+  "services": [
+    "Остекление балконов",
+    "Утепление",
+    "Отделка"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "https://vestimo-stroy.ru",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/731.png",
+  "theme": {
+    "--client-ink": "#1c191a",
+    "--client-carbon": "#1f1714",
+    "--client-cream": "#eab78f",
+    "--client-outline": "#685550",
+    "--client-white": "#fdfeff",
+    "--client-light": "#ece6ea",
+    "--client-far": "#cdc4c9",
+    "--client-near": "#f7f2f5",
+    "--client-word": "#443130",
+    "--client-muted": "#7e6865",
+    "--client-sticky": "#d8d0d4",
+    "--client-panel": "#ece8eb",
+    "--client-button": "#3d2d2d",
+    "--client-dialog": "#f5f2f4",
+    "--logo-back": "#282524"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "key": "714-rostatmaster",
+  "name": "Ростатмастер",
+  "location": "Казань, 2-я Юго-Западная, 7",
+  "summary": "Сравните холодное, тёплое или панорамное остекление и внутреннюю/наружную отделку.",
+  "services": [
+    "Холодное остекление",
+    "Тёплое остекление",
+    "Панорамное остекление",
+    "Наружная отделка",
+    "Внутренняя отделка"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "https://balkon-kazan.com",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/714.png",
+  "theme": {
+    "--client-ink": "#1c161a",
+    "--client-carbon": "#1e1114",
+    "--client-cream": "#e59b8e",
+    "--client-outline": "#654850",
+    "--client-white": "#fdfeff",
+    "--client-light": "#ebe1ea",
+    "--client-far": "#cbb9c9",
+    "--client-near": "#f7eff5",
+    "--client-word": "#41212f",
+    "--client-muted": "#7a5465",
+    "--client-sticky": "#d6c8d3",
+    "--client-panel": "#ebe4eb",
+    "--client-button": "#3b232c",
+    "--client-dialog": "#f4f0f4",
+    "--logo-back": "#fafbfc"
+  }
+}

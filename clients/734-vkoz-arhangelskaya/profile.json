@@ -1,0 +1,37 @@
+{
+  "key": "734-vkoz-arhangelskaya",
+  "name": "Волжско-Камский оконный завод",
+  "location": "Казань, ул. Архангельская, 14",
+  "summary": "Запросите оконную комплектацию балкона для отделения на Архангельской.",
+  "services": [
+    "Остекление балконов",
+    "Изготовление окон",
+    "Подбор окон"
+  ],
+  "heading": [
+    "Остекление",
+    "балконов",
+    "и лоджий"
+  ],
+  "scope": "windows",
+  "site": "https://vkoz-okna.ru",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/745.png",
+  "theme": {
+    "--client-ink": "#14191e",
+    "--client-carbon": "#10171c",
+    "--client-cream": "#a0b7b4",
+    "--client-outline": "#455562",
+    "--client-white": "#fdfeff",
+    "--client-light": "#dde6f2",
+    "--client-far": "#b1c4d7",
+    "--client-near": "#eff2fa",
+    "--client-word": "#1a3045",
+    "--client-muted": "#476882",
+    "--client-sticky": "#c3d0de",
+    "--client-panel": "#e1e8f0",
+    "--client-button": "#212d3b",
+    "--client-dialog": "#eff2f7",
+    "--logo-back": "#fafbfc"
+  }
+}

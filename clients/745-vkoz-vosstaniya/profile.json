@@ -1,0 +1,37 @@
+{
+  "key": "745-vkoz-vosstaniya",
+  "name": "Волжско-Камский оконный завод",
+  "location": "Казань, ул. Восстания, 18",
+  "summary": "Подберите оконную комплектацию балкона для производства и монтажа на этой точке.",
+  "services": [
+    "Остекление балконов",
+    "Изготовление окон",
+    "Монтаж окон"
+  ],
+  "heading": [
+    "Остекление",
+    "балконов",
+    "и лоджий"
+  ],
+  "scope": "windows",
+  "site": "https://2gis.ru/kazan/firm/70000001077169356",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/745.png",
+  "theme": {
+    "--client-ink": "#14191e",
+    "--client-carbon": "#10171c",
+    "--client-cream": "#a0b7b4",
+    "--client-outline": "#455562",
+    "--client-white": "#fdfeff",
+    "--client-light": "#dde6f2",
+    "--client-far": "#b1c4d7",
+    "--client-near": "#eff2fa",
+    "--client-word": "#1a3045",
+    "--client-muted": "#476882",
+    "--client-sticky": "#c3d0de",
+    "--client-panel": "#e1e8f0",
+    "--client-button": "#212d3b",
+    "--client-dialog": "#eff2f7",
+    "--logo-back": "#fafbfc"
+  }
+}

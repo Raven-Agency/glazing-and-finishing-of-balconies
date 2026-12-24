@@ -1,0 +1,36 @@
+{
+  "key": "747-okna-pro",
+  "name": "ОКНА ПРО",
+  "location": "Казань",
+  "summary": "Уточните состав остекления и отделки лоджии перед выездом специалиста.",
+  "services": [
+    "Остекление балконов",
+    "Отделка"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "https://oknapro.tb.ru/",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/747.png",
+  "theme": {
+    "--client-ink": "#151b19",
+    "--client-carbon": "#111b12",
+    "--client-cream": "#a7ca85",
+    "--client-outline": "#485e4c",
+    "--client-white": "#fdfeff",
+    "--client-light": "#deeae8",
+    "--client-far": "#b3cbc6",
+    "--client-near": "#f0f4f4",
+    "--client-word": "#1e3c2a",
+    "--client-muted": "#4c775e",
+    "--client-sticky": "#c5d5d1",
+    "--client-panel": "#e2ebea",
+    "--client-button": "#243529",
+    "--client-dialog": "#eff4f4",
+    "--logo-back": "#fafbfc"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": "739-okna-abc",
+  "name": "ОКНА АВС",
+  "location": "Казань, ул. Шамиля Усманова, 10",
+  "summary": "Уточните оконные конструкции для комплекса балконных работ и согласуйте состав сметы.",
+  "services": [
+    "Остекление балконов",
+    "Балкон под ключ",
+    "Замер"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "https://okna-abc.ru/balkony-i-lodzhii/",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/739.png",
+  "theme": {
+    "--client-ink": "#1b171a",
+    "--client-carbon": "#1d1213",
+    "--client-cream": "#e0a189",
+    "--client-outline": "#634b4e",
+    "--client-white": "#fdfeff",
+    "--client-light": "#eae2e9",
+    "--client-far": "#c9bcc7",
+    "--client-near": "#f6f0f5",
+    "--client-word": "#3e242d",
+    "--client-muted": "#775861",
+    "--client-sticky": "#d5cad2",
+    "--client-panel": "#eae5ea",
+    "--client-button": "#3a252b",
+    "--client-dialog": "#f4f1f4",
+    "--logo-back": "#fafbfc"
+  }
+}

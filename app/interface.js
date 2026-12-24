@@ -59,7 +59,8 @@ export function Menu() {
 const intents = ['Рассчитать стоимость', 'Записаться на замер', 'Подобрать остекление', 'Получить консультацию'];
 const options = ['Пока не определился', ...new Set([...prices, ...packages].map(([label]) => label).concat('Холодное остекление','Тёплое остекление','Панорамное остекление'))];
 
-export function Estimate() {
+export function Estimate({profile=null,options:scopedOptions}={}) {
+  const actualOptions=profile?scopedOptions:options;
   const form = useRef(null);
   const dialog = useRef(null);
   const submit = useRef(null);
@@ -75,12 +76,12 @@ export function Estimate() {
       if (!action) return;
       const fields = form.current.elements;
       if (intents.includes(action.dataset.intent)) fields.intent.value = action.dataset.intent;
-      if (options.includes(action.dataset.service)) fields.service.value = action.dataset.service;
+      if (actualOptions.includes(action.dataset.service)) fields.service.value = action.dataset.service;
     }
 
     document.addEventListener('click', applySelection);
     return () => document.removeEventListener('click', applySelection);
-  }, []);
+  }, [actualOptions]);
 
   function prepare(event) {
     event.preventDefault();
@@ -88,12 +89,13 @@ export function Estimate() {
     const dimensions = ['width', 'depth'].map(key => data.get(key));
     const details = data.get('details').trim();
     setSummary([
-      'Здравствуйте! Хочу обсудить балкон.',
+      profile?'Здравствуйте! Хочу обсудить балкон с '+profile.name+'.':'Здравствуйте! Хочу обсудить балкон.',
       'Цель: ' + data.get('intent'),
       'Работы: ' + data.get('service'),
       dimensions[0] && 'Ширина: ' + dimensions[0] + ' м',
       dimensions[1] && 'Глубина: ' + dimensions[1] + ' м',
       details && 'Комментарий: ' + details,
+      profile&&data.get('service').includes(' · пример')&&'Это демонстрационный вариант. Наличие и условия нужно уточнить.',
     ].filter(Boolean).join('\n'));
     setStatus('');
     dialog.current.showModal();
@@ -113,7 +115,7 @@ export function Estimate() {
   return <>
     <form ref={form} onSubmit={prepare}>
       <label>Цель обращения<select name="intent">{intents.map(intent => <option key={intent}>{intent}</option>)}</select></label>
-      <label>Планируемые работы<select name="service">{options.map(option => <option key={option}>{option}</option>)}</select></label>
+      <label>Планируемые работы<select name="service">{actualOptions.map(option => <option key={option}>{option}</option>)}</select></label>
       <div className="dimensions">
         <label>Ширина, м<input name="width" type="number" inputMode="decimal" min="0.01" step="0.01" placeholder="Например, 3" /></label>
         <label>Глубина, м<input name="depth" type="number" inputMode="decimal" min="0.01" step="0.01" placeholder="Например, 1,2" /></label>
@@ -127,8 +129,8 @@ export function Estimate() {
       <textarea ref={summaryField} readOnly aria-label="Текст заявки" rows="6" value={summary} />
       <button className="button filled" type="button" onClick={copy}>Скопировать заявку <Icon family="copy" /></button>
       <p className="status" role="status">{status}</p>
-      {contacts.demo && <p className="demo-note">Демонстрационные переходы. Контакты компании уточняются.</p>}
-      <div className="channels">{contacts.links.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer">{name} <Icon /></a>)}</div>
+      {profile?<><p className="demo-note">Демонстрация: ничего не отправлено. Скопируйте текст и используйте проверенный канал компании самостоятельно.</p><div className="channels">{["Telegram","WhatsApp","MAX"].map(name=><span key={name}>{name} · пример</span>)}</div></>:<>{contacts.demo && <p className="demo-note">Демонстрационные переходы. Контакты компании уточняются.</p>}
+      <div className="channels">{contacts.links.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer">{name} <Icon /></a>)}</div></>}
     </dialog>
   </>;
 }

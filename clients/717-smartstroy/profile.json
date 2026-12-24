@@ -1,0 +1,38 @@
+{
+  "key": "717-smartstroy",
+  "name": "Смартстрой. Казань",
+  "location": "Казань, ул. Родины, 41",
+  "summary": "Выберите остекление, утепление и отделку для полноценного обустройства лоджии.",
+  "services": [
+    "Остекление балконов",
+    "Утепление",
+    "Отделка",
+    "Балкон под ключ"
+  ],
+  "heading": [
+    "Остекление",
+    "и отделка",
+    "балконов"
+  ],
+  "scope": "full",
+  "site": "https://balkonstroy16.ru",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/717.png",
+  "theme": {
+    "--client-ink": "#141b1f",
+    "--client-carbon": "#101b1c",
+    "--client-cream": "#a0c9b6",
+    "--client-outline": "#455d63",
+    "--client-white": "#fdfeff",
+    "--client-light": "#ddeaf2",
+    "--client-far": "#b1cbd8",
+    "--client-near": "#eff4fa",
+    "--client-word": "#1a3b46",
+    "--client-muted": "#477683",
+    "--client-sticky": "#c3d5df",
+    "--client-panel": "#e1ebf1",
+    "--client-button": "#21343c",
+    "--client-dialog": "#eff4f7",
+    "--logo-back": "#fafbfc"
+  }
+}

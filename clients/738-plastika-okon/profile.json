@@ -1,0 +1,38 @@
+{
+  "key": "738-plastika-okon",
+  "name": "Пластика Окон",
+  "location": "Казань — адрес местного отделения уточняется",
+  "summary": "Выберите профиль и конфигурацию балконного остекления; казанская команда связана с поставками окон, исполнителя и местный порядок монтажа нужно уточнить.",
+  "services": [
+    "Подбор окон",
+    "Пластиковые окна",
+    "Остекление балконов",
+    "Изготовление окон"
+  ],
+  "heading": [
+    "Остекление",
+    "балконов",
+    "и лоджий"
+  ],
+  "scope": "windows",
+  "site": "https://www.plastika-okon.ru/about/",
+  "word": "БАЛКОНЫ",
+  "logo": "/client-art/738.png",
+  "theme": {
+    "--client-ink": "#161c20",
+    "--client-carbon": "#131c1f",
+    "--client-cream": "#aed0c2",
+    "--client-outline": "#4b6068",
+    "--client-white": "#fdfeff",
+    "--client-light": "#e0ebf5",
+    "--client-far": "#b6cddd",
+    "--client-near": "#f1f5fb",
+    "--client-word": "#223f4d",
+    "--client-muted": "#517b8c",
+    "--client-sticky": "#c7d7e2",
+    "--client-panel": "#e3ecf2",
+    "--client-button": "#273740",
+    "--client-dialog": "#f0f4f8",
+    "--logo-back": "#282524"
+  }
+}

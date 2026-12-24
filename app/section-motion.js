@@ -40,13 +40,16 @@ export function createSectionMotion(signal) {
       master.fromTo(e,{xPercent:i?8:-8},{xPercent:0,duration:weights[0]*.25,immediateRender:true},0)
        .to(e,{xPercent:i?31:-31,opacity:0,duration:weights[0]*.27},weights[0]*.78);
     });
-    master.to(q(compare,'.rail,.balanced,.comparison-text'),{opacity:0,duration:weights[0]*.19},weights[0]*.73);
+    master.to(q(compare,'.rail,.balanced,.comparison-text,.client-note'),{opacity:0,duration:weights[0]*.19},weights[0]*.73);
     const cards=q(service,'.service-line>div');
     cards.forEach((e,i)=>{
       const x=i===0?-33:i===cards.length-1?33:0;
       master.fromTo(e,{x,y:x?0:22,opacity:0},{x:0,y:0,opacity:1,duration:weights[1]*.22,immediateRender:true},starts[1]-weights[0]*.185+i*.024)
        .to(e,{opacity:0,y:i===1?-15:0,duration:weights[1]*.19},starts[1]+weights[1]*(i===1?.79:.90)+i*.012);
     });
+    const disclosure=service.querySelector('.client-note');
+    if(disclosure)master.fromTo(disclosure,{y:8,opacity:0},{y:0,opacity:1,duration:weights[1]*.22,immediateRender:true},starts[1]-weights[0]*.185)
+      .to(disclosure,{y:-8,opacity:0,duration:weights[1]*.19},starts[1]+weights[1]*.79);
     const firstGallery=starts[2];
     q(gallery,'.gallery-item').forEach((e,i)=>{
       const middle=e.classList.contains('gallery-main');
